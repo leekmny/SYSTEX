@@ -1,0 +1,72 @@
+{
+  "started_utc": "2026-12-07T05:05:49.772232+00:00",
+  "finished_utc": "2026-12-07T05:05:50.786771+00:00",
+  "release": "r-b4d6cbd902dc4f60",
+  "port": 8766,
+  "os": "Linux",
+  "architecture": "aarch64",
+  "python": "3.13.5",
+  "runtime_status": {
+    "runtime_os": "Linux",
+    "architecture": "aarch64",
+    "python": "3.13.5",
+    "version": "1.0.0",
+    "app_rss_bytes": 55164928,
+    "offline": true,
+    "selected_model": null,
+    "inference_device": null,
+    "supported_versions": {
+      "linux": [
+        "debian-12",
+        "debian-13",
+        "ubuntu-24.04"
+      ],
+      "windows": [
+        "11-23H2",
+        "11-24H2"
+      ]
+    },
+    "energy_wh": null
+  },
+  "model": "Raspberry Pi 5 Model B Rev 1.1",
+  "bundle_sha256": "0ee5d5c7ea0d715bacb0712fc94d753c334528c3f831dd16b3650115c19ef649",
+  "source_kind": "synthetic_fixture / educational_model",
+  "records": {
+    "linux-normal": "d1a9091f67774a1384b355a0a6004680",
+    "linux-mismatch": "6a312f9422c04377847e435586bf3864",
+    "windows-missing": "bfc2c38a91a94fa39cc4225c1f2a49f2",
+    "parser-v1": "60402fa86157452c8a402f8ce603a621",
+    "parser-v2": "b18de3b4fb1446689e8e0383816de2db",
+    "parser-replay": "1520163ab5c34fb486dabbce9b67b6f4",
+    "parser-compare": "9478fb67f1e44f17ab5774d954a2dd3b",
+    "policy-v1": "308ae670d8184b6caf6176ba1fc1b7a6",
+    "policy-v2": "77b37cf852d64263a4b62e25d20dcd3b",
+    "policy-replay": "4b994ec80bad42a493362b78a274f169",
+    "policy-compare": "f8456227ff8642afbff31afbf09ae6ba",
+    "snapshot-compare": "4dc1a835136946409509d51f478f9987",
+    "evaluation": "8e0004608ee74eeabb75b33cef2c2d3c"
+  },
+  "sha256": {
+    "evaluation.json": "0b61091601d95bd298fdd5591169fbc394c84e6039692eb7ea6d649c72664e7e",
+    "linux-mismatch.json": "d6a9c690e0afefb5fce77e6f1b57624d6325314acd4283affe972c7b4ef057f1",
+    "linux-normal.json": "676f2891109679ffbc5ecd2cc01994ee681c057b7c9b7cd090f6132eae55448e",
+    "parser-compare.json": "85b8ae976e72687f6bcc3600aa5209098c798f523889e5117e362100d886a61a",
+    "parser-replay.json": "0dd47cfefbfa8bd18ae52dff9af5912d17b57760da6fe7a8a6af090af1cf88c9",
+    "parser-v1.json": "f07d1a715c584f908d421b136a4956c8261c9f7755a83c821d1ab3a02de27ef2",
+    "parser-v2.json": "3c230762753768b096057fefb9345f08e0bf7ac62d8e9843001c3f08f6838dfa",
+    "policy-compare.json": "19d66c6bc0efc0e92530d75e504a3cca7d159e7dbc99003f56970b2c09a1d519",
+    "policy-replay.json": "75f280675a497f73ed7d550cc8259f61d9c60053ea502a32ae9e73b2d41e09c4",
+    "policy-v1.json": "d0c21e6574b4e8faeca7d45c9b60fdb9653473f335407be54447ee054467226a",
+    "policy-v2.json": "1030d696cf97add77d11cca1b8df3da81ba72260dcc1293d94541029b841173a",
+    "report.csv": "19eb8317d719e065ed5ae157a93dc53878c01a9554ab023ae7e053d5aae0296a",
+    "report.html": "a558425c586c8e7257736b9d34f072016291d4e3bba6561d5b9875654824d706",
+    "report.json": "f71a199ca986c839e38009d9dbbc9d30829176c1b1c30cd4f49cf7cfd76db2d3",
+    "report.md": "5aa5c0ac80f07325711828d95cab311856539a706049f188dfe3f391373e9ec1",
+    "snapshot-compare.json": "c21899dc206ebb97f6b82d46624cef16fb7b406503c42978d09039debc2af830",
+    "windows-missing.json": "5095d5d5d244a8c18e368b579cb4fbd3ee2cf0ba3eefddceff56aec58c87df65"
+  },
+  "rule_matches": 72,
+  "rule_total": 72,
+  "power_watts": null,
+  "network_isolation_verified": false
+}

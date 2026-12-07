@@ -1,0 +1,42 @@
+{
+  "id": "1cad8509b9734f4bbf4a97ffdb63c09c",
+  "kind": "compare",
+  "label": "변경 전후 비교",
+  "status": "completed",
+  "source_kind": "educational_model",
+  "created_at": "2026-12-07T05:10:10.081+00:00",
+  "finished_at": "2026-12-07T05:10:10.091+00:00",
+  "app_version": "1.0.0",
+  "architecture": "AMD64",
+  "runtime_os": "Windows",
+  "config": {
+    "after": "3263db5549c749a1be471132bfc30a4e",
+    "after_sha256": "0b521d5a36ade6dbd9b0c5cfbec08ad14b72fd698e5e2816dcaf5dd48baa6d35",
+    "before": "92c787ab4ae44120b243ec84678aa5b6",
+    "before_sha256": "426b2143b98716e30f73bef53d2cd4abd8b420aa53172f87901789feffc074e0"
+  },
+  "config_sha256": "17633f8799a8784064c024344cdc8a047b81eeb2131d8b70d4b2e106198c0152",
+  "payload": {
+    "after": {
+      "executed": 96,
+      "input_corpus_sha256": "b617fab98e9a67200b63d72ae0bb3a33ef54d2134c726e9606faa4067a08cfb3",
+      "target_version": "v2",
+      "unique_findings": 0,
+      "violations": 0
+    },
+    "app_rss_bytes_at_finish": 36225024,
+    "before": {
+      "executed": 96,
+      "input_corpus_sha256": "b617fab98e9a67200b63d72ae0bb3a33ef54d2134c726e9606faa4067a08cfb3",
+      "target_version": "v1",
+      "unique_findings": 1,
+      "violations": 26
+    },
+    "comparable": true,
+    "reason": "같은 시험 조건 및 입력열",
+    "total_elapsed_seconds": 0.0,
+    "violation_delta": -26
+  },
+  "output_sha256": "3c44b648bd87d2161b49a2b950610f5e84362a6cf74872941a554f458dc521ed",
+  "stop_requested": 0
+}

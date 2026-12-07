@@ -1,0 +1,102 @@
+{
+  "runtime": "Pi 5 ARM64, CPU, llama-server",
+  "hardware": "Raspberry Pi 5 Model B Rev 1.1",
+  "platform": "Linux-6.18.60+rpt-rpi-2712-aarch64-with-glibc2.41",
+  "protocol": {
+    "single_check": "CFG-01",
+    "smoke_input": "223",
+    "equal_cases": "8 snapshots + 4 lab runs, all registered observations",
+    "equal_time_seconds_per_arm": 180,
+    "lab_cases": 96,
+    "lab_seed": 42,
+    "models": [
+      "none",
+      "e2b",
+      "e4b"
+    ]
+  },
+  "inputs": [
+    {
+      "id": "203",
+      "sha256": "0e892dd58be7edbd214f875e01adb331d6ebe300ac959bab212db57c9ba5143e"
+    },
+    {
+      "id": "206",
+      "sha256": "36682092457355ac116ce0ea56244710ac4205e3b9a9e78cf68b1a0ae378494a"
+    },
+    {
+      "id": "214",
+      "sha256": "717d90e210b300a310a4c62117786043ce7d44a6f5047658f5a17a450267b3e9"
+    },
+    {
+      "id": "217",
+      "sha256": "df4ade36127b62619bdd1c2b552cef7a5e39efa806fbdf9edc3ac43fbb655fce"
+    },
+    {
+      "id": "223",
+      "sha256": "27b96d25711afe61ae6c9e2d9bd42cb67ea6c7c1ff6a4d04b1894f813b509fa8"
+    },
+    {
+      "id": "226",
+      "sha256": "4318f93105da90b404ac5a339fc69065f28174ae95247ce63777eddc3bd7b7cc"
+    },
+    {
+      "id": "228",
+      "sha256": "3d378f42a9e6c66c24b0afa2140e066e620d08799aab2d6718bdb58d6218042b"
+    },
+    {
+      "id": "230",
+      "sha256": "429c5c49d48fe5d031e624e27e6d04622704f7daa0629b50fa5960b96b400ef9"
+    }
+  ],
+  "model_manifest": {
+    "manifest_version": 1,
+    "metadata_checked": "2026-12-07",
+    "runtime": {
+      "repository": "https://github.com/ggml-org/llama.cpp",
+      "tag": "v1.1.1",
+      "commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "license": "MIT",
+      "binary": "llama-server",
+      "template": "tokenizer.chat_template (GGUF)",
+      "default_context": 2048,
+      "default_max_input_tokens": 1024,
+      "default_max_output_tokens": 192,
+      "default_threads": 4,
+      "parallel": 1,
+      "seed": 42,
+      "temperature": 0
+    },
+    "models": {
+      "e2b": {
+        "repository": "llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic-GGUF",
+        "revision": "e16997210b96c34c4dbd61a452765819db5f0c0e",
+        "filename": "gemma-4-E2B-it-ultra-uncensored-heretic-Q4_K_M.gguf",
+        "quantization": "Q4_K_M",
+        "size_bytes": 3427879136,
+        "sha256": "b458a896b652de933a587a660c21a4b2516f936934db328ae44bbad7a4518ac5",
+        "card_license": "apache-2.0"
+      },
+      "e4b": {
+        "repository": "spale04/gemma-4-E4B-it-heretic-GGUF",
+        "revision": "983b679f9013283cb43489ba58cbebad10d816fa",
+        "filename": "gemma-4-E4B-it-heretic-Q4_K_M-imat.gguf",
+        "quantization": "Q4_K_M-imat",
+        "size_bytes": 5302268832,
+        "sha256": "a90a897c1615b75c99e8af8864389c1bef81d136899515bf5a84f7bff85bd351",
+        "card_license": "apache-2.0"
+      }
+    }
+  },
+  "parameters": {
+    "context": 2048,
+    "input_tokens": 1024,
+    "output_tokens": 192,
+    "threads": 4,
+    "parallel": 1,
+    "request_seconds": 150,
+    "temperature": 0,
+    "seed": 42
+  },
+  "binary_sha256": "ce6f299bcf124d42fef0089cfb7375e33cd70a25459e19040a73e5160e29e3d5"
+}

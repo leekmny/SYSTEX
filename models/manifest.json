@@ -1,0 +1,39 @@
+{
+  "manifest_version": 1,
+  "metadata_checked": "2026-12-07",
+  "runtime": {
+    "repository": "https://github.com/ggml-org/llama.cpp",
+    "tag": "v1.1.1",
+    "commit": "1579b02545274244eb159d204218d8dfab37baf0",
+    "license": "MIT",
+    "binary": "llama-server",
+    "template": "tokenizer.chat_template (GGUF)",
+    "default_context": 2048,
+    "default_max_input_tokens": 1024,
+    "default_max_output_tokens": 192,
+    "default_threads": 4,
+    "parallel": 1,
+    "seed": 42,
+    "temperature": 0
+  },
+  "models": {
+    "e2b": {
+      "repository": "llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic-GGUF",
+      "revision": "e16997210b96c34c4dbd61a452765819db5f0c0e",
+      "filename": "gemma-4-E2B-it-ultra-uncensored-heretic-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "size_bytes": 3427879136,
+      "sha256": "b458a896b652de933a587a660c21a4b2516f936934db328ae44bbad7a4518ac5",
+      "card_license": "apache-2.0"
+    },
+    "e4b": {
+      "repository": "spale04/gemma-4-E4B-it-heretic-GGUF",
+      "revision": "983b679f9013283cb43489ba58cbebad10d816fa",
+      "filename": "gemma-4-E4B-it-heretic-Q4_K_M-imat.gguf",
+      "quantization": "Q4_K_M-imat",
+      "size_bytes": 5302268832,
+      "sha256": "a90a897c1615b75c99e8af8864389c1bef81d136899515bf5a84f7bff85bd351",
+      "card_license": "apache-2.0"
+    }
+  }
+}

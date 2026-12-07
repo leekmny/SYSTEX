@@ -1,0 +1,33 @@
+{
+  "before": {
+    "time_unix": 1796621082.4627833,
+    "load_1m_5m_15m": [
+      3.32958984375,
+      5.81884765625,
+      4.48828125
+    ],
+    "memory_available": 9964027904,
+    "swap_used": 1330741248,
+    "other_llama_server": [
+      {
+        "pid": 14292,
+        "parent_pid": 4302,
+        "rss": 5261230080,
+        "cpu_seconds": 2196.71
+      }
+    ],
+    "temperature_c": 61.15
+  },
+  "after": {
+    "time_unix": 1796621436.3824496,
+    "load_1m_5m_15m": [
+      3.9248046875,
+      4.3037109375,
+      4.18505859375
+    ],
+    "memory_available": 16253009920,
+    "swap_used": 134070272,
+    "other_llama_server": [],
+    "temperature_c": 66.1
+  }
+}

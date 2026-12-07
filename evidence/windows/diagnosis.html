@@ -1,0 +1,310 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>SYSTEX · 설정 진단 보고서</title><style>body{font:16px/1.65 system-ui,sans-serif;max-width:64rem;margin:auto;padding:2rem;color:#172a34}
+dt,th{font-weight:700}dd{margin:0 0 .5rem;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;border-bottom:1px solid #aab9bc;padding:.4rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5f4;padding:1rem}</style>
+<main><h1>SYSTEX · 설정 진단 보고서</h1><dl><dt>실행 ID</dt><dd>7e3d29fc75294026bb5e7b592a4ecd4c</dd><dt>자료 출처</dt><dd>합성 자료</dd><dt>상태</dt><dd>completed</dd><dt>시작</dt><dd>2026-12-07T05:10:07.196+00:00</dd><dt>실행 환경</dt><dd>Windows / AMD64</dd><dt>출력 SHA-256</dt><dd>03dd50ba0ed8574f860a4134c9cfdbc47a952c8690ef6834195d258ce8ab1e4c</dd></dl><p>설정 판정은 제공된 스냅샷 범위에 적용됩니다. 번들 시험은 프로젝트의 가상 데이터 모델을 측정합니다.</p><table><thead><tr><th>항목</th><th>판정 또는 값</th><th>근거 ID</th><th>설명</th></tr></thead>
+<tbody><tr><td>설정 기준 검토 기록</td><td>일치</td><td>E001</td><td>스냅샷의 값이 교육용 기준과 일치합니다.</td></tr><tr><td>AppArmor 프로필 강제 모드</td><td>일치</td><td>E002</td><td>스냅샷의 값이 교육용 기준과 일치합니다.</td></tr><tr><td>저널 영구 보관 설정</td><td>일치</td><td>E003</td><td>스냅샷의 값이 교육용 기준과 일치합니다.</td></tr><tr><td>감사 서비스 상태</td><td>기준 불일치</td><td>E004</td><td>스냅샷의 값이 교육용 기준과 다릅니다.</td></tr><tr><td>공유 자원의 기타 사용자 쓰기</td><td>일치</td><td>E005</td><td>스냅샷의 값이 교육용 기준과 일치합니다.</td></tr><tr><td>도메인 프로필 방화벽</td><td>적용 제외</td><td>M001</td><td>다른 OS에 적용하는 규칙입니다.</td></tr><tr><td>로그온 실패 감사</td><td>적용 제외</td><td>M001</td><td>다른 OS에 적용하는 규칙입니다.</td></tr><tr><td>이벤트 로그 서비스 상태</td><td>적용 제외</td><td>M001</td><td>다른 OS에 적용하는 규칙입니다.</td></tr><tr><td>공유 자원의 게스트 쓰기</td><td>적용 제외</td><td>M001</td><td>다른 OS에 적용하는 규칙입니다.</td></tr></tbody></table><h2>근거와 실행 기록</h2><pre>{
+  &quot;id&quot;: &quot;7e3d29fc75294026bb5e7b592a4ecd4c&quot;,
+  &quot;kind&quot;: &quot;diagnosis&quot;,
+  &quot;label&quot;: &quot;linux · snap-101&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;source_kind&quot;: &quot;synthetic_fixture&quot;,
+  &quot;created_at&quot;: &quot;2026-12-07T05:10:07.196+00:00&quot;,
+  &quot;finished_at&quot;: &quot;2026-12-07T05:10:07.205+00:00&quot;,
+  &quot;app_version&quot;: &quot;1.0.0&quot;,
+  &quot;architecture&quot;: &quot;AMD64&quot;,
+  &quot;runtime_os&quot;: &quot;Windows&quot;,
+  &quot;config&quot;: {
+    &quot;engine&quot;: &quot;snapshot-1.0&quot;,
+    &quot;input_sha256&quot;: &quot;4596255009da1da6469db671108d63bf8ac9d74adff927a9b5805d4ecc6b6f7f&quot;
+  },
+  &quot;config_sha256&quot;: &quot;ca32004a90229bbcb3c5edc61a98f3f5580ab07a04adb51b578ee7b2ef22b11e&quot;,
+  &quot;payload&quot;: {
+    &quot;elapsed_seconds&quot;: 0.0,
+    &quot;engine_version&quot;: &quot;snapshot-1.0&quot;,
+    &quot;evidence&quot;: {
+      &quot;E001&quot;: {
+        &quot;field&quot;: &quot;baseline_reviewed&quot;,
+        &quot;kind&quot;: &quot;fact&quot;,
+        &quot;pointer&quot;: &quot;/facts/0&quot;,
+        &quot;source&quot;: &quot;review_record&quot;,
+        &quot;value&quot;: true
+      },
+      &quot;E002&quot;: {
+        &quot;field&quot;: &quot;apparmor_profile_enforcing&quot;,
+        &quot;kind&quot;: &quot;fact&quot;,
+        &quot;pointer&quot;: &quot;/facts/1&quot;,
+        &quot;source&quot;: &quot;policy_export&quot;,
+        &quot;value&quot;: true
+      },
+      &quot;E003&quot;: {
+        &quot;field&quot;: &quot;journal_persistent&quot;,
+        &quot;kind&quot;: &quot;fact&quot;,
+        &quot;pointer&quot;: &quot;/facts/2&quot;,
+        &quot;source&quot;: &quot;audit_export&quot;,
+        &quot;value&quot;: true
+      },
+      &quot;E004&quot;: {
+        &quot;field&quot;: &quot;auditd_active&quot;,
+        &quot;kind&quot;: &quot;fact&quot;,
+        &quot;pointer&quot;: &quot;/facts/3&quot;,
+        &quot;source&quot;: &quot;service_export&quot;,
+        &quot;value&quot;: false
+      },
+      &quot;E005&quot;: {
+        &quot;field&quot;: &quot;export_other_write&quot;,
+        &quot;kind&quot;: &quot;fact&quot;,
+        &quot;pointer&quot;: &quot;/facts/4&quot;,
+        &quot;source&quot;: &quot;access_export&quot;,
+        &quot;value&quot;: false
+      },
+      &quot;M001&quot;: {
+        &quot;field&quot;: &quot;os_family&quot;,
+        &quot;kind&quot;: &quot;scope&quot;,
+        &quot;pointer&quot;: &quot;/os_family&quot;,
+        &quot;value&quot;: &quot;linux&quot;
+      },
+      &quot;M002&quot;: {
+        &quot;field&quot;: &quot;os_version&quot;,
+        &quot;kind&quot;: &quot;scope&quot;,
+        &quot;pointer&quot;: &quot;/os_version&quot;,
+        &quot;value&quot;: &quot;debian-12&quot;
+      },
+      &quot;M003&quot;: {
+        &quot;field&quot;: &quot;facts_count&quot;,
+        &quot;kind&quot;: &quot;inventory&quot;,
+        &quot;pointer&quot;: &quot;/facts&quot;,
+        &quot;value&quot;: 5
+      }
+    },
+    &quot;input_sha256&quot;: &quot;4596255009da1da6469db671108d63bf8ac9d74adff927a9b5805d4ecc6b6f7f&quot;,
+    &quot;results&quot;: [
+      {
+        &quot;applicable_os&quot;: &quot;both&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;debian-12&quot;,
+          &quot;debian-13&quot;,
+          &quot;ubuntu-24.04&quot;,
+          &quot;11-23H2&quot;,
+          &quot;11-24H2&quot;
+        ],
+        &quot;assumption&quot;: &quot;같은 기준을 검토했는지 자료 작성자가 표시합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;CFG-01&quot;,
+        &quot;condition&quot;: &quot;baseline_reviewed = true&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;E001&quot;
+        ],
+        &quot;expected_value&quot;: true,
+        &quot;reason&quot;: &quot;스냅샷의 값이 교육용 기준과 일치합니다.&quot;,
+        &quot;required_field&quot;: &quot;baseline_reviewed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;title&quot;: &quot;설정 기준 검토 기록&quot;
+      },
+      {
+        &quot;applicable_os&quot;: &quot;linux&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;debian-12&quot;,
+          &quot;debian-13&quot;,
+          &quot;ubuntu-24.04&quot;
+        ],
+        &quot;assumption&quot;: &quot;지정한 시험 프로필 하나에 적용합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;LNX-01&quot;,
+        &quot;condition&quot;: &quot;apparmor_profile_enforcing = true&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;E002&quot;
+        ],
+        &quot;expected_value&quot;: true,
+        &quot;reason&quot;: &quot;스냅샷의 값이 교육용 기준과 일치합니다.&quot;,
+        &quot;required_field&quot;: &quot;apparmor_profile_enforcing&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;title&quot;: &quot;AppArmor 프로필 강제 모드&quot;
+      },
+      {
+        &quot;applicable_os&quot;: &quot;linux&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;debian-12&quot;,
+          &quot;debian-13&quot;,
+          &quot;ubuntu-24.04&quot;
+        ],
+        &quot;assumption&quot;: &quot;제공한 journald 저장 설정을 사용합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;LNX-02&quot;,
+        &quot;condition&quot;: &quot;journal_persistent = true&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;E003&quot;
+        ],
+        &quot;expected_value&quot;: true,
+        &quot;reason&quot;: &quot;스냅샷의 값이 교육용 기준과 일치합니다.&quot;,
+        &quot;required_field&quot;: &quot;journal_persistent&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;title&quot;: &quot;저널 영구 보관 설정&quot;
+      },
+      {
+        &quot;applicable_os&quot;: &quot;linux&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;debian-12&quot;,
+          &quot;debian-13&quot;,
+          &quot;ubuntu-24.04&quot;
+        ],
+        &quot;assumption&quot;: &quot;수집 당시의 auditd 상태를 사용합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;LNX-03&quot;,
+        &quot;condition&quot;: &quot;auditd_active = true&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;E004&quot;
+        ],
+        &quot;expected_value&quot;: true,
+        &quot;reason&quot;: &quot;스냅샷의 값이 교육용 기준과 다릅니다.&quot;,
+        &quot;required_field&quot;: &quot;auditd_active&quot;,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;title&quot;: &quot;감사 서비스 상태&quot;
+      },
+      {
+        &quot;applicable_os&quot;: &quot;linux&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;debian-12&quot;,
+          &quot;debian-13&quot;,
+          &quot;ubuntu-24.04&quot;
+        ],
+        &quot;assumption&quot;: &quot;표시된 모드 비트 한 항목만 비교합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;LNX-04&quot;,
+        &quot;condition&quot;: &quot;export_other_write = false&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;E005&quot;
+        ],
+        &quot;expected_value&quot;: false,
+        &quot;reason&quot;: &quot;스냅샷의 값이 교육용 기준과 일치합니다.&quot;,
+        &quot;required_field&quot;: &quot;export_other_write&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;title&quot;: &quot;공유 자원의 기타 사용자 쓰기&quot;
+      },
+      {
+        &quot;applicable_os&quot;: &quot;windows&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;11-23H2&quot;,
+          &quot;11-24H2&quot;
+        ],
+        &quot;assumption&quot;: &quot;도메인 프로필의 설정값을 사용합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;WIN-01&quot;,
+        &quot;condition&quot;: &quot;domain_firewall_enabled = true&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;M001&quot;
+        ],
+        &quot;expected_value&quot;: true,
+        &quot;reason&quot;: &quot;다른 OS에 적용하는 규칙입니다.&quot;,
+        &quot;required_field&quot;: &quot;domain_firewall_enabled&quot;,
+        &quot;status&quot;: &quot;not_applicable&quot;,
+        &quot;title&quot;: &quot;도메인 프로필 방화벽&quot;
+      },
+      {
+        &quot;applicable_os&quot;: &quot;windows&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;11-23H2&quot;,
+          &quot;11-24H2&quot;
+        ],
+        &quot;assumption&quot;: &quot;자료에 기록된 로그온 실패 감사 값을 사용합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;WIN-02&quot;,
+        &quot;condition&quot;: &quot;audit_logon_failure = true&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;M001&quot;
+        ],
+        &quot;expected_value&quot;: true,
+        &quot;reason&quot;: &quot;다른 OS에 적용하는 규칙입니다.&quot;,
+        &quot;required_field&quot;: &quot;audit_logon_failure&quot;,
+        &quot;status&quot;: &quot;not_applicable&quot;,
+        &quot;title&quot;: &quot;로그온 실패 감사&quot;
+      },
+      {
+        &quot;applicable_os&quot;: &quot;windows&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;11-23H2&quot;,
+          &quot;11-24H2&quot;
+        ],
+        &quot;assumption&quot;: &quot;수집 당시의 Windows Event Log 서비스 상태를 사용합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;WIN-03&quot;,
+        &quot;condition&quot;: &quot;eventlog_running = true&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;M001&quot;
+        ],
+        &quot;expected_value&quot;: true,
+        &quot;reason&quot;: &quot;다른 OS에 적용하는 규칙입니다.&quot;,
+        &quot;required_field&quot;: &quot;eventlog_running&quot;,
+        &quot;status&quot;: &quot;not_applicable&quot;,
+        &quot;title&quot;: &quot;이벤트 로그 서비스 상태&quot;
+      },
+      {
+        &quot;applicable_os&quot;: &quot;windows&quot;,
+        &quot;applicable_versions&quot;: [
+          &quot;11-23H2&quot;,
+          &quot;11-24H2&quot;
+        ],
+        &quot;assumption&quot;: &quot;자료에 명시된 게스트 공유 쓰기 설정 한 항목만 비교합니다.&quot;,
+        &quot;baseline_source&quot;: &quot;SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md&quot;,
+        &quot;check_id&quot;: &quot;WIN-04&quot;,
+        &quot;condition&quot;: &quot;share_guest_write = false&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;M001&quot;
+        ],
+        &quot;expected_value&quot;: false,
+        &quot;reason&quot;: &quot;다른 OS에 적용하는 규칙입니다.&quot;,
+        &quot;required_field&quot;: &quot;share_guest_write&quot;,
+        &quot;status&quot;: &quot;not_applicable&quot;,
+        &quot;title&quot;: &quot;공유 자원의 게스트 쓰기&quot;
+      }
+    ],
+    &quot;snapshot&quot;: {
+      &quot;architecture&quot;: &quot;aarch64&quot;,
+      &quot;asset_id&quot;: &quot;asset-100&quot;,
+      &quot;created_at&quot;: &quot;2026-05-02T09:00:00+09:00&quot;,
+      &quot;facts&quot;: [
+        {
+          &quot;field&quot;: &quot;baseline_reviewed&quot;,
+          &quot;source&quot;: &quot;review_record&quot;,
+          &quot;value&quot;: true
+        },
+        {
+          &quot;field&quot;: &quot;apparmor_profile_enforcing&quot;,
+          &quot;source&quot;: &quot;policy_export&quot;,
+          &quot;value&quot;: true
+        },
+        {
+          &quot;field&quot;: &quot;journal_persistent&quot;,
+          &quot;source&quot;: &quot;audit_export&quot;,
+          &quot;value&quot;: true
+        },
+        {
+          &quot;field&quot;: &quot;auditd_active&quot;,
+          &quot;source&quot;: &quot;service_export&quot;,
+          &quot;value&quot;: false
+        },
+        {
+          &quot;field&quot;: &quot;export_other_write&quot;,
+          &quot;source&quot;: &quot;access_export&quot;,
+          &quot;value&quot;: false
+        }
+      ],
+      &quot;gaps&quot;: [],
+      &quot;imported_at&quot;: &quot;2026-12-07T05:10:07.196068+00:00&quot;,
+      &quot;os_family&quot;: &quot;linux&quot;,
+      &quot;os_version&quot;: &quot;debian-12&quot;,
+      &quot;schema_version&quot;: &quot;1&quot;,
+      &quot;snapshot_id&quot;: &quot;snap-101&quot;,
+      &quot;source_kind&quot;: &quot;synthetic_fixture&quot;
+    },
+    &quot;summary&quot;: {
+      &quot;fail&quot;: 1,
+      &quot;not_applicable&quot;: 4,
+      &quot;not_run&quot;: 0,
+      &quot;pass&quot;: 4,
+      &quot;unknown&quot;: 0
+    }
+  },
+  &quot;output_sha256&quot;: &quot;03dd50ba0ed8574f860a4134c9cfdbc47a952c8690ef6834195d258ce8ab1e4c&quot;,
+  &quot;stop_requested&quot;: 0
+}</pre></main></html>

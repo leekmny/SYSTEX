@@ -1,0 +1,12 @@
+{
+  "scope": "traced E2B cold smoke; SYSTEX child processes only",
+  "syscalls": "connect",
+  "sha256": "5bc8c27060cc4264137831578b872bc1b2ccc74295bead49b29c8496760f0b55",
+  "calls": 314,
+  "families": {
+    "AF_INET": 314
+  },
+  "loopback_ipv4": 314,
+  "other_ipv4": 0,
+  "isolation_verified": false
+}

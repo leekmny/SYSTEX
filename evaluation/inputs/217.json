@@ -1,0 +1,43 @@
+{
+  "schema_version": "1",
+  "snapshot_id": "snap-217",
+  "asset_id": "asset-217",
+  "os_family": "linux",
+  "os_version": "debian-13",
+  "architecture": "aarch64",
+  "created_at": "2026-06-14T02:30:15Z",
+  "source_kind": "synthetic_fixture",
+  "facts": [
+    {
+      "field": "export_other_write",
+      "value": true,
+      "source": "access_export"
+    },
+    {
+      "field": "auditd_active",
+      "value": false,
+      "source": "service_export"
+    },
+    {
+      "field": "apparmor_profile_enforcing",
+      "value": true,
+      "source": "policy_export"
+    },
+    {
+      "field": "export_other_write",
+      "value": false,
+      "source": "access_export"
+    },
+    {
+      "field": "journal_persistent",
+      "value": true,
+      "source": "audit_export"
+    },
+    {
+      "field": "baseline_reviewed",
+      "value": true,
+      "source": "review_record"
+    }
+  ],
+  "gaps": []
+}

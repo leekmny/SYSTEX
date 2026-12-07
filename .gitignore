@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.systex/
+*.sqlite*
+.env
+*.gguf
+*.pem
+*.key
+dist/
+.hallmark/

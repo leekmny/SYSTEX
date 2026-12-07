@@ -1,0 +1,103 @@
+{
+  "check_order": [
+    "CFG-01",
+    "LNX-01",
+    "LNX-02",
+    "LNX-03",
+    "LNX-04",
+    "WIN-01",
+    "WIN-02",
+    "WIN-03",
+    "WIN-04"
+  ],
+  "cases": {
+    "203": [
+      "pass E002",
+      "pass E005",
+      "pass E004",
+      "pass E001",
+      "pass E003",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001"
+    ],
+    "206": [
+      "pass E002",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "fail E001",
+      "pass E004",
+      "pass E005",
+      "fail E003"
+    ],
+    "214": [
+      "pass E003",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "pass E001",
+      "unknown E005",
+      "fail E004",
+      "pass E002"
+    ],
+    "217": [
+      "pass E006",
+      "pass E003",
+      "pass E005",
+      "fail E002",
+      "unknown E001 E004",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001"
+    ],
+    "223": [
+      "not_applicable M001 M002",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001 M002",
+      "not_applicable M001 M002",
+      "not_applicable M001 M002",
+      "not_applicable M001 M002"
+    ],
+    "226": [
+      "unknown M002",
+      "unknown M002",
+      "unknown M002",
+      "unknown M002",
+      "unknown M002",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001"
+    ],
+    "228": [
+      "fail E004",
+      "fail E003",
+      "fail E001",
+      "unknown M003",
+      "fail E002",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001"
+    ],
+    "230": [
+      "pass E005",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "not_applicable M001",
+      "pass E004",
+      "pass E003",
+      "pass E001",
+      "pass E002"
+    ]
+  }
+}

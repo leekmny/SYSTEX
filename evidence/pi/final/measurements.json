@@ -1,0 +1,93 @@
+{
+  "started_utc": "2026-12-07T05:23:00.270719+00:00",
+  "finished_utc": "2026-12-07T05:23:06.035379+00:00",
+  "release": "r-32831fdb3c6c4ac9",
+  "port": 8766,
+  "os": "Linux",
+  "architecture": "aarch64",
+  "python": "3.13.5",
+  "runtime_status": {
+    "runtime_os": "Linux",
+    "architecture": "aarch64",
+    "python": "3.13.5",
+    "version": "1.0.0",
+    "app_rss_bytes": 55083008,
+    "offline": true,
+    "selected_model": null,
+    "inference_device": null,
+    "supported_versions": {
+      "linux": [
+        "debian-12",
+        "debian-13",
+        "ubuntu-24.04"
+      ],
+      "windows": [
+        "11-23H2",
+        "11-24H2"
+      ]
+    },
+    "energy_wh": null
+  },
+  "model": "Raspberry Pi 5 Model B Rev 1.1",
+  "bundle_sha256": "df4c4073e4a8956d9621386567d9a12d7f9450423240aa74c578324688abec09",
+  "source_kind": "synthetic_fixture / educational_model",
+  "records": {
+    "linux-normal": "858d638f1d5d466eae1c6f83ba4ea53c",
+    "linux-mismatch": "7f91421e373347b289728a58df8900b9",
+    "windows-missing": "1eb9b37396a0490d91e54f0fbfb30823",
+    "parser-v1": "7c7e68a56c8d46feb8600ed58dc6bfb7",
+    "parser-v2": "6043dd1551b448cd84a0a92fb0e8c91c",
+    "parser-replay": "e63d79b18d114d83b476548fda54b152",
+    "parser-compare": "a8928bfefb2e4025bd6e007efe2059fa",
+    "policy-v1": "78411756be384f479f7c5c2702b36e22",
+    "policy-v2": "6c138ede5259404f9acd2e994883e5b1",
+    "policy-replay": "f091b8c89b694ed1bfb652960dc705f4",
+    "policy-compare": "2b67b142ae23423abee7cba6b3ad9a32",
+    "snapshot-compare": "d613e7bbe93c4069866147ad7f71888b",
+    "evaluation": "bbf88b138d4c446eb01ddb88ec8ea9de"
+  },
+  "sha256": {
+    "evaluation.json": "77fa0e40c06ac22090711079cdb6729c91669aa007254e0af3e24418987cd833",
+    "linux-mismatch.json": "19398d6d5f53513f7134fe010faf6a5ddc2ac8b53ddd959f82bd7c0dd3cd0944",
+    "linux-normal.json": "5f719e8e743e357c960183048159b509a7b6577cba892b9431f448bdb7c51de3",
+    "parser-compare.json": "3366a9a2fa85d41e01c9c696ff6333d9ce28d997c40401640e996275bb30a26d",
+    "parser-replay.json": "12c6457efc20d7505074e286b29defbb10f886acf2b4aa16d53cade6653845c6",
+    "parser-v1.json": "2023982d9e86cf5b92bd284a4a049676eba70eadd684258304a29770a18e6d7a",
+    "parser-v2.json": "32028535837fade0ba0d4d57dddbce32bf13f8a369c4197b29b6b62842ffcfe9",
+    "policy-compare.json": "f8cba9442d3545c3f09719e41433185efe80b5f087e30c32ce9e652720481c47",
+    "policy-replay.json": "66b2503d92099a36b7c4ea68689d5e522787f327a7a8377b5a63c7db9ce3087d",
+    "policy-v1.json": "183a88e5cc68b8871d1919aee78b3ea232770d6d16926c802697307ffe5b4d3b",
+    "policy-v2.json": "67a102f80e183847ad1f0f74ad99c6cf2bb773a40136802093d05a9fa91b50de",
+    "report.csv": "cafbddfe6279a27831ac5682e5ba31ab4d5f3799bf174f346fe4129ccf4b932d",
+    "report.html": "1d05f1eefafc4d7774c609a1e7e639f96cb7ee69451d026745f3655a6aaf3294",
+    "report.json": "b055f0cd13cae3e683a88f80b7c42c27f869098d3c354f03e4d846f4dbbc07ea",
+    "report.md": "de8282ec22f37d3e8bc4258b5251c931814b75ef9fb506c9f4a8e0493f044e8d",
+    "snapshot-compare.json": "fda330a3205a773611459b90dc1dffb8c6cfefaf54fa5ce9defc0f9d7a53e5fb",
+    "windows-missing.json": "97cec9f9ccb59c90448969dade759268418ceec0bbe149d53d264729e40a7043"
+  },
+  "source_sha256": {
+    "scripts/demo.py": "5c0c99f4d9cd27726029d340b936f40d8d4aa56624af6ae707d789dab66ef798",
+    "scripts/deploy.py": "d0462be75d3a8c8a9846b970a097c32710cec2ee78afc70f773f15cc60083e42",
+    "scripts/model_prepare.py": "c7480c4c9e964f158ecc101fceabb7eaf7c01c89a2b76b1cc29bc4cb05e07a1e",
+    "scripts/verify_pi.py": "70b8b7aea42d07043b5a840fe8cf33f0e51d6e4b6be240ddcf6e6fcc6366a758",
+    "systex/__init__.py": "a7df308974a113bff3a18559ea1a552d18ba12abd39baaaf9474776cca2d51e9",
+    "systex/__main__.py": "8e214349c6185cb687d94bf858a1420686da7a6f4048c7352816e23c75cd0911",
+    "systex/benchmark.py": "6a9eaeb04ab982390c2a9cfc4c669cd3b4900711ab85289d6c87184344250190",
+    "systex/diagnostics.py": "4cac5d660e8a20437d599c6671d4efabccfca7ffb21ff9f6d497ca18caf902c6",
+    "systex/evaluation.py": "9c5aca94e1e5df141387ca493838656236c23fabcbb146fed0ae89a2201c4a6a",
+    "systex/lab.py": "76a0ec81921d0e84ca553e205fddfca2d1dccad831ac47cbe51a8da8f96f0e4c",
+    "systex/lab_worker.py": "418b47c27fb7df95b6b06df5ed70be4a9b152891e8353b57d583d971a8f5915f",
+    "systex/models.py": "911a79cd1b0ef5d39cc490ee44464538bf7829283c3d6e264ec8a53709a81514",
+    "systex/reports.py": "c09429eed692053efa92b73f7c6633bd8dc2deae9d7d9b9fc15fa295ec07f972",
+    "systex/service.py": "071ee079560095e1d78eee064dfbe5f1c5789249c9d8cb126c3da7c65a577add",
+    "systex/static/app.js": "6543b4f563c6502fd8ec06279aae879975dbad0c70c77485595f2eb8040cdc0f",
+    "systex/static/index.html": "f17c878c31d017b45b3ad52bb0f3b753132c3a895e3914141117bc2c07fda159",
+    "systex/static/style.css": "dda57b04ac4f97330890410d23ad88cf16e22d46628d3307c42dac4df36f0d50",
+    "systex/store.py": "7c4169652766a45bff3d1857eb9b646f6b43ccb860b79f99bef9b92f3423c752",
+    "systex/web.py": "77b368c4b4a44764b0534d84e2021d636ba56081c18cebe12f2e31c12bdfba18"
+  },
+  "rule_matches": 72,
+  "rule_total": 72,
+  "power_watts": null,
+  "network_isolation_verified": false
+}

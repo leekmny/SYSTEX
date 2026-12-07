@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>SYSTEX 연구 작업대</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<header>
+  <div class="bar wrap"><a class="brand" href="#overview" aria-label="SYSTEX 현황"><span class="mark" aria-hidden="true"></span>SYSTEX</a><span class="descriptor">오프라인 연구 작업대</span><span id="runtime" class="runtime">실행 장치 확인 중</span></div>
+  <nav aria-label="작업 메뉴"><div class="tabs wrap">
+    <a href="#overview">현황</a><a href="#import">자료 가져오기</a><a href="#diagnosis">설정 진단</a><a href="#lab">Fuzz Lab</a><a href="#compare">전후 비교</a><a href="#models">모델 비교</a><a href="#reports">보고서</a>
+  </div></nav>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+  <noscript>실행 이력과 검사를 사용하려면 이 로컬 페이지에서 JavaScript를 켜 주세요.</noscript>
+  <p role="status" id="notice" hidden></p>
+  <div class="page-heading"><div><h1 id="page-title">연구 현황</h1><p id="page-intro">설정 진단과 교육용 시험의 실행 기록을 확인합니다.</p></div><button type="button" id="refresh">새로 고침</button></div>
+  <section data-page="overview">
+    <div id="overview-facts" class="metrics" aria-label="실행 현황"></div>
+    <div class="start-links"><a href="#import"><strong>스냅샷 진단</strong><span>Linux 또는 Windows 설정 자료 가져오기</span></a><a href="#lab"><strong>교육용 Fuzz Lab</strong><span>번들 대상의 입력 생성과 상태 시험</span></a></div>
+    <h2>최근 실행</h2><div id="recent" class="ledger"></div>
+  </section>
+  <section data-page="import" hidden>
+    <div class="columns">
+      <form id="upload-form" class="panel"><h2>스냅샷 파일</h2><p>정해진 스키마의 UTF-8 JSON 파일을 선택하세요. 최대 64 KiB입니다.</p>
+        <label for="file">로컬 파일</label><input type="file" id="file" accept=".json,application/json" required>
+        <button class="primary" type="submit">파일 진단</button></form>
+      <form id="example-form" class="panel"><h2>번들 합성 자료</h2><p>정상, 기준 불일치, 누락, 상충, 지원 범위 밖 사례를 시험할 수 있습니다.</p>
+        <label for="example">예제 파일</label><select id="example" required></select>
+        <button type="submit">예제 진단</button></form>
+    </div>
+    <h2>지원하는 설정 프로필</h2><dl class="facts"><dt>Linux</dt><dd>Debian 12, Debian 13, Ubuntu 24.04</dd><dt>Windows</dt><dd>Windows 11 23H2, 24H2</dd></dl>
+  </section>
+  <section data-page="diagnosis" hidden>
+    <div class="toolbar"><label for="diagnosis-picker">진단 기록</label><select id="diagnosis-picker"></select><a class="button" href="#import">자료 가져오기</a></div>
+    <div id="diagnosis-view"></div>
+  </section>
+  <section data-page="lab" hidden>
+    <form id="lab-form" class="panel"><h2>시험 조건</h2>
+      <div class="fields"><label>번들 대상<select id="target"><option value="parser">스냅샷 파서</option><option value="policy">정책 상태 모델</option></select></label>
+        <label>대상 버전<select id="version"><option value="v1">v1 (교육용 결함)</option><option value="v2">v2 (수정본)</option></select></label>
+        <label>시드<input type="number" id="seed" min="0" max="4294967295" value="42" required></label>
+        <label>사례 수<input type="number" id="cases" min="1" max="2048" value="96" required></label>
+        <label>시간 제한(초)<input type="number" id="seconds" min="0.001" max="30" step="any" value="5" required></label></div>
+      <button class="primary" type="submit">시험 실행</button></form>
+    <div class="toolbar"><label for="lab-picker">시험 기록</label><select id="lab-picker"></select></div><div id="lab-view"></div>
+  </section>
+  <section data-page="compare" hidden>
+    <form id="compare-form" class="panel"><h2>두 실행 선택</h2><p>설정 진단은 같은 자산과 프로필을, 교육용 시험은 같은 대상과 입력열을 비교합니다.</p>
+      <div class="fields"><label>이전 기록<select id="before" required></select></label><label>이후 기록<select id="after" required></select></label></div>
+      <button type="submit" class="primary">변경 확인</button></form>
+    <div id="compare-view"></div>
+  </section>
+  <section data-page="models" hidden>
+    <div class="columns"><form id="model-form" class="panel"><h2>로컬 모델 해석</h2><p>Pi에서 규칙 판정과 시험 관측값을 읽고 근거를 설명합니다.</p>
+      <label>해석할 기록<select id="model-source" required></select></label><label>모델<select id="model"><option value="e2b">Gemma 4 E2B</option><option value="e4b">Gemma 4 E4B</option></select></label>
+      <button class="primary" type="submit">모델 해석 실행</button></form>
+      <form id="benchmark-form" class="panel"><h2>모델 비교 실험</h2><p>같은 자료로 AI 없음, E2B, E4B를 차례로 실행합니다.</p>
+        <label>설명 범위<select id="protocol"><option value="representative">자료당 대표 검사 1개 (Pi 권장)</option><option value="all_checks">모든 검사 설명</option></select></label>
+        <fieldset class="source-field"><legend>비교할 진단 자료</legend>
+          <p id="source-order">실행 시각이 이른 자료부터 최대 32개를 사용합니다.</p>
+          <div id="benchmark-source" class="source-list" aria-describedby="source-order"></div>
+          <div class="source-controls"><span role="status" id="source-count"></span><button type="button" id="clear-sources">선택 해제</button></div>
+        </fieldset>
+        <div class="fields"><label>비교 조건<select id="mode"><option value="equal_cases">동일 자료·사례 수</option><option value="equal_time">동일 시간 예산</option></select></label><label>예산(초)<input id="benchmark-seconds" type="number" min="1" max="3600" value="180" required></label></div>
+        <button type="submit" id="start-benchmark">비교 실험 실행</button></form></div>
+    <div class="toolbar"><label for="model-picker">모델 실행 기록</label><select id="model-picker"></select></div><div id="model-view"></div>
+    <div class="toolbar"><h2>공통 규칙 평가</h2><button id="evaluate" type="button">독립 평가 묶음 채점</button></div>
+  </section>
+  <section data-page="reports" hidden>
+    <div class="toolbar"><label for="report-picker">내보낼 실행</label><select id="report-picker"></select></div>
+    <div id="reports-view"></div>
+  </section>
+</main>
+</body>
+</html>

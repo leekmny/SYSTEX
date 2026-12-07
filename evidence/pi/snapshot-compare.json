@@ -1,0 +1,116 @@
+{
+  "id": "4dc1a835136946409509d51f478f9987",
+  "kind": "compare",
+  "label": "변경 전후 비교",
+  "status": "completed",
+  "source_kind": "synthetic_fixture",
+  "created_at": "2026-12-07T05:05:50.719+00:00",
+  "finished_at": "2026-12-07T05:05:50.728+00:00",
+  "app_version": "1.0.0",
+  "architecture": "aarch64",
+  "runtime_os": "Linux",
+  "config": {
+    "after": "6a312f9422c04377847e435586bf3864",
+    "before": "d1a9091f67774a1384b355a0a6004680"
+  },
+  "config_sha256": "ba7bd5c279467693bdea11f0aa58cbb926a3879ff155ec88cac78caed7349b6b",
+  "payload": {
+    "after": {
+      "architecture": "aarch64",
+      "asset_id": "asset-100",
+      "created_at": "2026-05-02T09:00:00+09:00",
+      "imported_at": "2026-12-07T05:05:49.800177+00:00",
+      "os_family": "linux",
+      "os_version": "debian-12",
+      "schema_version": "1",
+      "snapshot_id": "snap-101",
+      "source_kind": "synthetic_fixture"
+    },
+    "after_sha256": "4596255009da1da6469db671108d63bf8ac9d74adff927a9b5805d4ecc6b6f7f",
+    "app_rss_bytes_at_finish": 54689792,
+    "before": {
+      "architecture": "aarch64",
+      "asset_id": "asset-100",
+      "created_at": "2026-05-01T09:00:00+09:00",
+      "imported_at": "2026-12-07T05:05:49.775627+00:00",
+      "os_family": "linux",
+      "os_version": "debian-12",
+      "schema_version": "1",
+      "snapshot_id": "snap-100",
+      "source_kind": "synthetic_fixture"
+    },
+    "before_sha256": "fb6b3624ada084b9f9db655e7dbc9dfe52af25e2c3cd24c76c72d24bc71cff36",
+    "changed_at": null,
+    "changes": [
+      {
+        "after_evidence_ids": [
+          "E004"
+        ],
+        "after_status": "fail",
+        "before_evidence_ids": [
+          "E004"
+        ],
+        "before_status": "pass",
+        "check_id": "LNX-03",
+        "title": "감사 서비스 상태"
+      }
+    ],
+    "comparable": true,
+    "compared": 5,
+    "excluded": [
+      {
+        "after_evidence_ids": [
+          "M001"
+        ],
+        "after_status": "not_applicable",
+        "before_evidence_ids": [
+          "M001"
+        ],
+        "before_status": "not_applicable",
+        "check_id": "WIN-01",
+        "title": "도메인 프로필 방화벽"
+      },
+      {
+        "after_evidence_ids": [
+          "M001"
+        ],
+        "after_status": "not_applicable",
+        "before_evidence_ids": [
+          "M001"
+        ],
+        "before_status": "not_applicable",
+        "check_id": "WIN-02",
+        "title": "로그온 실패 감사"
+      },
+      {
+        "after_evidence_ids": [
+          "M001"
+        ],
+        "after_status": "not_applicable",
+        "before_evidence_ids": [
+          "M001"
+        ],
+        "before_status": "not_applicable",
+        "check_id": "WIN-03",
+        "title": "이벤트 로그 서비스 상태"
+      },
+      {
+        "after_evidence_ids": [
+          "M001"
+        ],
+        "after_status": "not_applicable",
+        "before_evidence_ids": [
+          "M001"
+        ],
+        "before_status": "not_applicable",
+        "check_id": "WIN-04",
+        "title": "공유 자원의 게스트 쓰기"
+      }
+    ],
+    "reason": "두 자료의 생성 시각 사이에 관측값이 달라진 항목을 표시합니다. 정확한 변경 시각은 미상입니다.",
+    "scope": "동일 자산·프로필에서 양쪽 모두 값이 확정된 항목",
+    "total_elapsed_seconds": 6.539000060001854e-05
+  },
+  "output_sha256": "06b0cd5990650d7bcb8059f09a463dc14f5bcb0aa61722de27972ac16fd6f8fa",
+  "stop_requested": 0
+}

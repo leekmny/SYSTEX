@@ -1,0 +1,172 @@
+{
+  "$defs": {
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "enum": [
+            "baseline_reviewed",
+            "apparmor_profile_enforcing",
+            "journal_persistent",
+            "auditd_active",
+            "export_other_write",
+            "domain_firewall_enabled",
+            "audit_logon_failure",
+            "eventlog_running",
+            "share_guest_write"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "boolean"
+        },
+        "source": {
+          "enum": [
+            "policy_export",
+            "service_export",
+            "audit_export",
+            "access_export",
+            "review_record"
+          ],
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field",
+        "value",
+        "source"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "Gap": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "enum": [
+            "baseline_reviewed",
+            "apparmor_profile_enforcing",
+            "journal_persistent",
+            "auditd_active",
+            "export_other_write",
+            "domain_firewall_enabled",
+            "audit_logon_failure",
+            "eventlog_running",
+            "share_guest_write"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "reason": {
+          "enum": [
+            "not_collected",
+            "ambiguous"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field",
+        "reason"
+      ],
+      "title": "Gap",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "snapshot_id": {
+      "pattern": "^snap-[0-9]{3,12}$",
+      "title": "Snapshot Id",
+      "type": "string"
+    },
+    "asset_id": {
+      "pattern": "^asset-[0-9]{3,12}$",
+      "title": "Asset Id",
+      "type": "string"
+    },
+    "os_family": {
+      "enum": [
+        "linux",
+        "windows"
+      ],
+      "title": "Os Family",
+      "type": "string"
+    },
+    "os_version": {
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9.-]{0,31}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Os Version"
+    },
+    "architecture": {
+      "enum": [
+        "aarch64",
+        "x86_64",
+        "armv7l",
+        "x86",
+        "unknown"
+      ],
+      "title": "Architecture",
+      "type": "string"
+    },
+    "created_at": {
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,6})?(Z|[+-][0-9]{2}:[0-9]{2})$",
+      "title": "Created At",
+      "type": "string"
+    },
+    "source_kind": {
+      "enum": [
+        "synthetic_fixture",
+        "user_snapshot"
+      ],
+      "title": "Source Kind",
+      "type": "string"
+    },
+    "facts": {
+      "items": {
+        "$ref": "#/$defs/Fact"
+      },
+      "maxItems": 128,
+      "title": "Facts",
+      "type": "array"
+    },
+    "gaps": {
+      "items": {
+        "$ref": "#/$defs/Gap"
+      },
+      "maxItems": 32,
+      "title": "Gaps",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "snapshot_id",
+    "asset_id",
+    "os_family",
+    "os_version",
+    "architecture",
+    "created_at",
+    "source_kind",
+    "facts",
+    "gaps"
+  ],
+  "title": "Snapshot",
+  "type": "object"
+}

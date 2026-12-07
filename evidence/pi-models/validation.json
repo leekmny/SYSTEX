@@ -1,0 +1,88 @@
+{
+  "pending_records": [
+    "all-checks-e4b.json"
+  ],
+  "algorithm": "SHA-256",
+  "checks": "ledger config/payload and model input/output hashes, model digest, cited IDs, uncertainty and evidence score readback, original smoke-to-ledger binding, common record signatures and trace bytes",
+  "records": [
+    {
+      "file": "initial/ledger-smoke-e2b.json",
+      "run_id": "a0e0667bf326430f8efdb5d800beffae",
+      "status": "error",
+      "verified_annotations": 0,
+      "config_sha256": "d82386d00300f3f9caa99b447582d9fc20ac317bf1b66156b6b0bfd019fdd5b4",
+      "payload_sha256": "f595e8d86cd5c9d7ed98f348d9e88a5162a5a317ba0eed7c1939b2bc413baf0e"
+    },
+    {
+      "file": "initial/ledger-smoke-e4b.json",
+      "run_id": "d1c9038c826c418fafa28e644d68b85e",
+      "status": "error",
+      "verified_annotations": 0,
+      "config_sha256": "91fb4e493d5c0a726265e9c97697f889770e40cd86fe34ef92ad26d46e50d0a9",
+      "payload_sha256": "e453acd2f2f503505f73eeb774d409d742972c5058534db7647e5d85cc491c25"
+    },
+    {
+      "file": "ledger-smoke-e2b.json",
+      "run_id": "66826072612f4950b00bec488fbcca54",
+      "status": "completed",
+      "verified_annotations": 1,
+      "config_sha256": "d6c7c8529a74cd05369a8809805706017f4be503b2f8c491de716edd610ccc71",
+      "payload_sha256": "64dcfc3c417b1cd4e15634f438f0e6c01723eb07aa7bd3c8c8d180a098858766"
+    },
+    {
+      "file": "ledger-smoke-e4b.json",
+      "run_id": "185a7aee24b44a24baf11ef6c81f82ea",
+      "status": "completed",
+      "verified_annotations": 1,
+      "config_sha256": "e26da374f3ebe8e14fec8fecabb3fd7bec58ed6c2859e48ad9bfde439b8ece7e",
+      "payload_sha256": "aca853342006917e47b26eb4fc6a3d68f3242c627de6d077d460b89e54fa7d50"
+    },
+    {
+      "file": "equal_time.json",
+      "run_id": "af851869c3214ad5b199aeeb7c66ef73",
+      "status": "completed",
+      "verified_annotations": 17,
+      "config_sha256": "5c5abcbcbecbc9fb2ee4de604ed6f0050f4d3d9bee69270e75821ccee35bedfd",
+      "payload_sha256": "6d14cb32a859edaf7034a43fb9d0eef95ee3dd5164affbbbca088043fbff62ce"
+    },
+    {
+      "file": "equal_cases.json",
+      "run_id": "514fb45fc1a04ee99ab92cd07f090edd",
+      "status": "completed",
+      "verified_annotations": 24,
+      "config_sha256": "9960a840c6d15fec3587f9464df1881aa1a49aad684a6489d0a6a2ddf658fafb",
+      "payload_sha256": "91d3af260acb4dc7077503be460220ba91872b2df72ce9043131c11790a65433"
+    },
+    {
+      "file": "all-checks-e2b.json",
+      "run_id": "5ce5eaac2d1040e5994305b2c16eaf56",
+      "status": "completed",
+      "verified_annotations": 9,
+      "config_sha256": "dd7a149060fbcce342b58ec3afdbaa7dc6896e81f466096c2808d82893bd8fc4",
+      "payload_sha256": "7d113c2d5eac4e38b76fafcdae6961070563acfb1b65a5790170440260c628ed"
+    }
+  ],
+  "local_file_sha256": {
+    "all-checks-e2b-environment.json": "84baff78c8c7fc09d8971f36ca56a3569ac3d574592ff0322f5b20d1060a44bc",
+    "all-checks-e2b.json": "b645570e5b751cc09b1d2e664807a1ccc205ec06af05c5aa8304a7d4a940e8a9",
+    "benchmark-resource-samples.jsonl": "f03a0ac65e1f39b6373a7e8bf1967504010423a380a9b1ac1e30974394fd933d",
+    "equal-time-dashboard.png": "3644c948879ec72650badb3f39882573bc15c7f5cca51208012776cd26e1c38e",
+    "equal_cases-environment.json": "aac990ae137bb5e7b0c6b1d276abea05c4c74ffcafc7e1ac0f630bbeebef09e7",
+    "equal_cases.json": "f49c6548e88611d792cb044b311dd2077833830be51cb42d0284c16899764011",
+    "equal_time-environment.json": "3585907d8f232dfe59be3dac43cdf147631681f3c43cdd9cc7f90cd01ff2bff5",
+    "equal_time.json": "fa319901b12c67c4f1bd03351bf4a7e205a0c3503dbd28d569433128f5dfe6b3",
+    "initial/connect-e2b.log": "5bc8c27060cc4264137831578b872bc1b2ccc74295bead49b29c8496760f0b55",
+    "initial/connect-summary.json": "ce4a0cc9643b6ddf7298e04eb45dd4e4248993aea10e2d4be004cd4d4a41e9b6",
+    "initial/ledger-smoke-e2b.json": "1b5ab830a9f04f79a1a641a1b3caf754d96c22e01dd3edea027fd3daec09932a",
+    "initial/ledger-smoke-e4b.json": "e4eeae58b998823f344cfbf341cbe2562f284d3ac614960b55854e13023dcf0c",
+    "initial/protocol.json": "14875bcd10c5f620b66389a6c781c3baeb71a3a0db10550c38a502441213b46f",
+    "initial/smoke-e2b.json": "e008e1f43082916d6fc403296f2a46d2bc9f17e3604ac27f072099597f87338e",
+    "initial/smoke-e4b.json": "7c7ad763f29ce696acb0652510df976c80d18d0efc052704e22146ff0e1945ee",
+    "ledger-smoke-e2b.json": "19ced7e85e8800b8ceda274a1cce9278e3a5e7e7df7faf2c906b30b5440beb67",
+    "ledger-smoke-e4b.json": "d40762cbfeb9e798c1e0af2cd778fe1e7200dbe5e3ba44fcf9b3809f89ca2af0",
+    "protocol.json": "508bbcb8d8c4d2c2948f6f89239778679631e5ac7a78b9cad919355302d3a743",
+    "README.md": "9e5d3f1a6b346f9edaf897903d3dcfe1699c795ae3515d0e5f6827898f9c5a0b",
+    "smoke-e2b.json": "0bc644b8afc20eeada0fc49300bceabd02d8dc23c2c061f92e25acac16c897fe",
+    "smoke-e4b.json": "f3b63e8b2bff277f23fcffd1ec8258de6a034c3e825398482f01fa5b8ab467b2"
+  }
+}

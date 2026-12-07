@@ -1,0 +1,130 @@
+{
+  "id": "66826072612f4950b00bec488fbcca54",
+  "kind": "model",
+  "label": "Gemma 4 E2B · 단일 검사 실측",
+  "status": "completed",
+  "source_kind": "synthetic_fixture",
+  "created_at": "2026-12-07T05:24:41.939+00:00",
+  "finished_at": "2026-12-07T05:24:41.947+00:00",
+  "app_version": "1.0.0",
+  "architecture": "aarch64",
+  "runtime_os": "Linux",
+  "config": {
+    "model": "e2b",
+    "observation_file_mtime_utc": "2026-12-07T05:23:24.717944+00:00",
+    "original_sha256": "e6b6353cb19d4d18ba6e0f14c376be67bf4d041582f3a3aad9fea6af0400ae4e",
+    "record_origin": "observed_smoke",
+    "selected_checks": [
+      "CFG-01"
+    ],
+    "source_id": "6a7462231ec043bdb584f18a02eb3d92",
+    "source_sha256": "eb029ae7eee9dc468b267d82e0128b7e2c5378367776d5340fc2d6d2d2a65c9e"
+  },
+  "config_sha256": "d6c7c8529a74cd05369a8809805706017f4be503b2f8c491de716edd610ccc71",
+  "payload": {
+    "annotations": [
+      {
+        "answer": {
+          "check_id": "CFG-01",
+          "evidence_ids": [
+            "M001",
+            "M002"
+          ],
+          "explanation": "범위 적용 불가함(outside_scope)으로 관측됨.",
+          "uncertainty": "outside_scope"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "6903e033f3b2050651df983ce920d42d8b35e7beb3bcbad6a5f2bc211ed1e99c",
+            "seconds": 12.372780127000624,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 10560.563,
+              "predicted_n": 70,
+              "prompt_ms": 1806.419,
+              "prompt_n": 165
+            }
+          }
+        ],
+        "check_id": "CFG-01",
+        "errors": [],
+        "input_tokens": 165,
+        "output_tokens": 70,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      }
+    ],
+    "architecture": "aarch64",
+    "config_sha256": "fc36e2c263d2f9631bc6f9f3c4590cd5f14522f1bbf91bde55308f0d7bd18748",
+    "inference_device": "Raspberry Pi 5 Model B Rev 1.1",
+    "input_sha256": "3192a7747a4219c032f1c64826f11dce3eb5382a2de099c1bda294d665580fb7",
+    "manifest": {
+      "card_license": "apache-2.0",
+      "chat_template": "GGUF metadata (jinja)",
+      "chat_template_sha256": "cb23dde3c1830a9fa8f2834d1951ec1c3055667b9007a126785872e922435d49",
+      "filename": "gemma-4-E2B-it-ultra-uncensored-heretic-Q4_K_M.gguf",
+      "parameters": {
+        "context": 2048,
+        "enable_thinking": false,
+        "input_tokens": 1024,
+        "output_tokens": 192,
+        "parallel": 1,
+        "request_seconds": 600,
+        "seed": 42,
+        "temperature": 0,
+        "threads": 4,
+        "warmup": false
+      },
+      "quantization": "Q4_K_M",
+      "repository": "llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic-GGUF",
+      "revision": "e16997210b96c34c4dbd61a452765819db5f0c0e",
+      "runtime_version": "version: 1.1.0-dev (build 1, commit 59b716523)\nbuilt with Clang 22.1.8 for Linux aarch64",
+      "sha256": "b458a896b652de933a587a660c21a4b2516f936934db328ae44bbad7a4518ac5",
+      "size_bytes": 3427879136
+    },
+    "metrics": {
+      "app_peak_rss_bytes": 42663936,
+      "attempts": 1,
+      "elapsed_seconds": 56.7399969119997,
+      "energy_joules": null,
+      "exact_evidence": 1,
+      "inference_seconds": 12.372780127000624,
+      "load_seconds": 6.8972158560000025,
+      "matched_uncertainty": 1,
+      "model_peak_rss_bytes": 5008408576,
+      "retries": 0,
+      "valid_responses": 1
+    },
+    "model": "e2b",
+    "model_unloaded": true,
+    "observations": [
+      {
+        "check_id": "CFG-01",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "M001",
+            "kind": "scope",
+            "value": "windows"
+          },
+          {
+            "id": "M002",
+            "kind": "scope",
+            "value": "outside_supported_versions"
+          }
+        ],
+        "field": "baseline_reviewed",
+        "status": "not_applicable"
+      }
+    ],
+    "output_sha256": "df3e8e72f58d59dbc0ec73bb3e83dbb6ee13850a1d85b1cb66460e52d77482da",
+    "reason": null,
+    "runtime_os": "Linux",
+    "status": "completed"
+  },
+  "output_sha256": "64dcfc3c417b1cd4e15634f438f0e6c01723eb07aa7bd3c8c8d180a098858766",
+  "stop_requested": 0
+}

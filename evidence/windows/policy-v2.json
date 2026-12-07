@@ -1,0 +1,197 @@
+{
+  "id": "3263db5549c749a1be471132bfc30a4e",
+  "kind": "lab",
+  "label": "policy · v2",
+  "status": "completed",
+  "source_kind": "educational_model",
+  "created_at": "2026-12-07T05:10:09.215+00:00",
+  "finished_at": "2026-12-07T05:10:09.636+00:00",
+  "app_version": "1.0.0",
+  "architecture": "AMD64",
+  "runtime_os": "Windows",
+  "config": {
+    "cases": 96,
+    "seconds": 8.0,
+    "seed": 42,
+    "target": "policy",
+    "version": "v2"
+  },
+  "config_sha256": "0111126f02f0e039115c22a57f71116f25be9f16966564a9887b137236ae1865",
+  "payload": {
+    "app_rss_bytes_at_finish": 36216832,
+    "architecture": "AMD64",
+    "branch_coverage": null,
+    "budget": {
+      "cases": 96,
+      "max_input_bytes": 512,
+      "max_relation_pairs": 9,
+      "max_state_steps": 12,
+      "seconds": 8.0,
+      "seed": 42
+    },
+    "config_sha256": "f02401a09594ed24b6026d01e632989c3bcd2167d57cf307326dfd6053cbb6ef",
+    "elapsed_seconds": 0.4219999999986612,
+    "engine_version": "systex-lab/1",
+    "evidence": {
+      "L001": {
+        "case": 1,
+        "check_id": "relation_count",
+        "expected": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3
+        ],
+        "input_sha256": "e9a8be529012102cd8a88b9b7a2b9d5f62e9c8700d7c761e4756900edbf6a1e2",
+        "method": "state_generation",
+        "observed": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3
+        ],
+        "original_input": {
+          "steps": [
+            [
+              "add",
+              "s0",
+              "r2"
+            ],
+            [
+              "remove",
+              "s0",
+              "r0"
+            ],
+            [
+              "add",
+              "s2",
+              "r0"
+            ],
+            [
+              "add",
+              "s2",
+              "r1"
+            ],
+            [
+              "add",
+              "s0",
+              "r0"
+            ],
+            [
+              "add",
+              "s0",
+              "r2"
+            ],
+            [
+              "add",
+              "s2",
+              "r0"
+            ],
+            [
+              "remove",
+              "s0",
+              "r1"
+            ],
+            [
+              "remove",
+              "s0",
+              "r0"
+            ],
+            [
+              "remove",
+              "s1",
+              "r1"
+            ]
+          ]
+        }
+      },
+      "L002": {
+        "case": 3,
+        "check_id": "input_rejection",
+        "expected": "rejected",
+        "input_sha256": "df420910eb335ab235083d7b942e6bb514c016900a8c26d034524727288ba4d8",
+        "method": "mutation",
+        "observed": "rejected",
+        "original_input": {
+          "steps": [
+            [
+              "add",
+              "s1",
+              "r0"
+            ],
+            [
+              "add",
+              "s1",
+              "r0"
+            ],
+            [
+              "add",
+              "s1",
+              "r0"
+            ],
+            "unlisted"
+          ]
+        }
+      }
+    },
+    "executed": 96,
+    "expected_rejections": 11,
+    "findings": [],
+    "input_corpus_sha256": "b617fab98e9a67200b63d72ae0bb3a33ef54d2134c726e9606faa4067a08cfb3",
+    "methods": {
+      "generation": 0,
+      "mutation": 32,
+      "state_generation": 64
+    },
+    "observations_sha256": "3f48016ed41dc8fb2815b71f8d25ab44de8f6810d67741cd47336fd1b7dd4cab",
+    "peak_rss_bytes": 34107392,
+    "profile": "bundled_educational",
+    "python": "3.11.18",
+    "results": [
+      {
+        "check_id": "relation_count",
+        "evidence_ids": [
+          "L001"
+        ],
+        "label": "관계 표시 건수",
+        "status": "pass",
+        "tested": 85
+      },
+      {
+        "check_id": "input_rejection",
+        "evidence_ids": [
+          "L002"
+        ],
+        "label": "형식 오류 입력 거부",
+        "status": "pass",
+        "tested": 11
+      }
+    ],
+    "run_id": "3263db5549c749a1be471132bfc30a4e",
+    "runtime_os": "Windows",
+    "seed": 42,
+    "source_kind": "educational_model",
+    "status": "completed",
+    "target_id": "policy",
+    "target_version": "v2",
+    "total_elapsed_seconds": 0.4219999999986612,
+    "unique_findings": 0,
+    "valid": 85,
+    "valid_ratio": 0.8854166666666666,
+    "violations": 0
+  },
+  "output_sha256": "0b521d5a36ade6dbd9b0c5cfbec08ad14b72fd698e5e2816dcaf5dd48baa6d35",
+  "stop_requested": 0
+}

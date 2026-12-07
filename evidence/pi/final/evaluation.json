@@ -1,0 +1,975 @@
+{
+  "id": "bbf88b138d4c446eb01ddb88ec8ea9de",
+  "kind": "evaluation",
+  "label": "독립 설정 평가 묶음",
+  "status": "completed",
+  "source_kind": "synthetic_fixture",
+  "created_at": "2026-12-07T05:23:05.902+00:00",
+  "finished_at": "2026-12-07T05:23:05.925+00:00",
+  "app_version": "1.0.0",
+  "architecture": "aarch64",
+  "runtime_os": "Linux",
+  "config": {},
+  "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "payload": {
+    "actual_negative": 19,
+    "actual_positive": 8,
+    "app_rss_bytes_at_finish": 54706176,
+    "architecture": "aarch64",
+    "case_count": 8,
+    "cases": [
+      {
+        "case_id": "203",
+        "input_sha256": "0e892dd58be7edbd214f875e01adb331d6ebe300ac959bab212db57c9ba5143e",
+        "rows": [
+          {
+            "check_id": "CFG-01",
+            "evidence_ids": [
+              "E002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E002"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-01",
+            "evidence_ids": [
+              "E005"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E005"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-02",
+            "evidence_ids": [
+              "E004"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E004"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-03",
+            "evidence_ids": [
+              "E001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E001"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-04",
+            "evidence_ids": [
+              "E003"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E003"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "WIN-01",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-02",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-03",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-04",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          }
+        ],
+        "rules_sha256": "65174a9723ce06b63f20f6a0d53188d94e6c96a66074d54f8e7377a14fd95d5e"
+      },
+      {
+        "case_id": "206",
+        "input_sha256": "36682092457355ac116ce0ea56244710ac4205e3b9a9e78cf68b1a0ae378494a",
+        "rows": [
+          {
+            "check_id": "CFG-01",
+            "evidence_ids": [
+              "E002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E002"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-01",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-02",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-03",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-04",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-01",
+            "evidence_ids": [
+              "E001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E001"
+            ],
+            "expected_status": "fail",
+            "status": "fail"
+          },
+          {
+            "check_id": "WIN-02",
+            "evidence_ids": [
+              "E004"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E004"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "WIN-03",
+            "evidence_ids": [
+              "E005"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E005"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "WIN-04",
+            "evidence_ids": [
+              "E003"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E003"
+            ],
+            "expected_status": "fail",
+            "status": "fail"
+          }
+        ],
+        "rules_sha256": "af41b8a38397b57635d285d871116b184c9026f47f7276b792b8c4af5b37bfaf"
+      },
+      {
+        "case_id": "214",
+        "input_sha256": "717d90e210b300a310a4c62117786043ce7d44a6f5047658f5a17a450267b3e9",
+        "rows": [
+          {
+            "check_id": "CFG-01",
+            "evidence_ids": [
+              "E003"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E003"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-01",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-02",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-03",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-04",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-01",
+            "evidence_ids": [
+              "E001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E001"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "WIN-02",
+            "evidence_ids": [
+              "E005"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E005"
+            ],
+            "expected_status": "unknown",
+            "status": "unknown"
+          },
+          {
+            "check_id": "WIN-03",
+            "evidence_ids": [
+              "E004"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E004"
+            ],
+            "expected_status": "fail",
+            "status": "fail"
+          },
+          {
+            "check_id": "WIN-04",
+            "evidence_ids": [
+              "E002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E002"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          }
+        ],
+        "rules_sha256": "0dee3d322895fdc8a5b7eb10946386c8bdba5f78b3c1a0687e2291cf7e8e8b77"
+      },
+      {
+        "case_id": "217",
+        "input_sha256": "df4ade36127b62619bdd1c2b552cef7a5e39efa806fbdf9edc3ac43fbb655fce",
+        "rows": [
+          {
+            "check_id": "CFG-01",
+            "evidence_ids": [
+              "E006"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E006"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-01",
+            "evidence_ids": [
+              "E003"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E003"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-02",
+            "evidence_ids": [
+              "E005"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E005"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-03",
+            "evidence_ids": [
+              "E002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E002"
+            ],
+            "expected_status": "fail",
+            "status": "fail"
+          },
+          {
+            "check_id": "LNX-04",
+            "evidence_ids": [
+              "E001",
+              "E004"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E001",
+              "E004"
+            ],
+            "expected_status": "unknown",
+            "status": "unknown"
+          },
+          {
+            "check_id": "WIN-01",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-02",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-03",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-04",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          }
+        ],
+        "rules_sha256": "abc7786cc2e00078ce8ff3b75e0d7bcc04717f36d75d3d54e757673c0f7161d2"
+      },
+      {
+        "case_id": "223",
+        "input_sha256": "27b96d25711afe61ae6c9e2d9bd42cb67ea6c7c1ff6a4d04b1894f813b509fa8",
+        "rows": [
+          {
+            "check_id": "CFG-01",
+            "evidence_ids": [
+              "M001",
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001",
+              "M002"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-01",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-02",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-03",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-04",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-01",
+            "evidence_ids": [
+              "M001",
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001",
+              "M002"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-02",
+            "evidence_ids": [
+              "M001",
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001",
+              "M002"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-03",
+            "evidence_ids": [
+              "M001",
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001",
+              "M002"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-04",
+            "evidence_ids": [
+              "M001",
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001",
+              "M002"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          }
+        ],
+        "rules_sha256": "b5f84514fbc7f99a4d66419a30f82568bc63559fcf3690601ca71a9a4c66f80f"
+      },
+      {
+        "case_id": "226",
+        "input_sha256": "4318f93105da90b404ac5a339fc69065f28174ae95247ce63777eddc3bd7b7cc",
+        "rows": [
+          {
+            "check_id": "CFG-01",
+            "evidence_ids": [
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M002"
+            ],
+            "expected_status": "unknown",
+            "status": "unknown"
+          },
+          {
+            "check_id": "LNX-01",
+            "evidence_ids": [
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M002"
+            ],
+            "expected_status": "unknown",
+            "status": "unknown"
+          },
+          {
+            "check_id": "LNX-02",
+            "evidence_ids": [
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M002"
+            ],
+            "expected_status": "unknown",
+            "status": "unknown"
+          },
+          {
+            "check_id": "LNX-03",
+            "evidence_ids": [
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M002"
+            ],
+            "expected_status": "unknown",
+            "status": "unknown"
+          },
+          {
+            "check_id": "LNX-04",
+            "evidence_ids": [
+              "M002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M002"
+            ],
+            "expected_status": "unknown",
+            "status": "unknown"
+          },
+          {
+            "check_id": "WIN-01",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-02",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-03",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-04",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          }
+        ],
+        "rules_sha256": "946c564caf0d9e3ca1967d918a07c51137ee94960c666b302a1250ab4040e412"
+      },
+      {
+        "case_id": "228",
+        "input_sha256": "3d378f42a9e6c66c24b0afa2140e066e620d08799aab2d6718bdb58d6218042b",
+        "rows": [
+          {
+            "check_id": "CFG-01",
+            "evidence_ids": [
+              "E004"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E004"
+            ],
+            "expected_status": "fail",
+            "status": "fail"
+          },
+          {
+            "check_id": "LNX-01",
+            "evidence_ids": [
+              "E003"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E003"
+            ],
+            "expected_status": "fail",
+            "status": "fail"
+          },
+          {
+            "check_id": "LNX-02",
+            "evidence_ids": [
+              "E001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E001"
+            ],
+            "expected_status": "fail",
+            "status": "fail"
+          },
+          {
+            "check_id": "LNX-03",
+            "evidence_ids": [
+              "M003"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M003"
+            ],
+            "expected_status": "unknown",
+            "status": "unknown"
+          },
+          {
+            "check_id": "LNX-04",
+            "evidence_ids": [
+              "E002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E002"
+            ],
+            "expected_status": "fail",
+            "status": "fail"
+          },
+          {
+            "check_id": "WIN-01",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-02",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-03",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-04",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          }
+        ],
+        "rules_sha256": "0d17b9ed2d7d8ee27aff65efd388c8c5150d835975d9f8891910809255131cb4"
+      },
+      {
+        "case_id": "230",
+        "input_sha256": "429c5c49d48fe5d031e624e27e6d04622704f7daa0629b50fa5960b96b400ef9",
+        "rows": [
+          {
+            "check_id": "CFG-01",
+            "evidence_ids": [
+              "E005"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E005"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "LNX-01",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-02",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-03",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "LNX-04",
+            "evidence_ids": [
+              "M001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "M001"
+            ],
+            "expected_status": "not_applicable",
+            "status": "not_applicable"
+          },
+          {
+            "check_id": "WIN-01",
+            "evidence_ids": [
+              "E004"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E004"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "WIN-02",
+            "evidence_ids": [
+              "E003"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E003"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "WIN-03",
+            "evidence_ids": [
+              "E001"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E001"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          },
+          {
+            "check_id": "WIN-04",
+            "evidence_ids": [
+              "E002"
+            ],
+            "evidence_match": true,
+            "expected_ids": [
+              "E002"
+            ],
+            "expected_status": "pass",
+            "status": "pass"
+          }
+        ],
+        "rules_sha256": "c5fcb0db015d9ea231bb895e4a117f3071ec7753afff7669c54f1b079fb83ed6"
+      }
+    ],
+    "elapsed_seconds": 0.00360392399943521,
+    "engine_version": "snapshot-1.0",
+    "evidence_denominator": 72,
+    "evidence_matches": 72,
+    "exact_status_matches": 72,
+    "excluded": 37,
+    "expected_unknown": 8,
+    "false_negative": 0,
+    "false_positive": 0,
+    "model": "none",
+    "runtime_os": "Linux",
+    "scope": "독립 정답표와 대조한 합성 자료의 규칙 판정 및 근거 ID 집합",
+    "source_kind": "synthetic_fixture",
+    "total": 72,
+    "total_elapsed_seconds": 0.0036281829998188186,
+    "true_positive": 8,
+    "truth_sha256": "556f92da123509b0814c10d7b284852797acc5e75419f0f3282002be123bae14",
+    "unknown": 8
+  },
+  "output_sha256": "79ad3527b86746c82f4a77c1c68a8ea8bd7368ace5323ea4e93f32f8c6cebd19",
+  "stop_requested": 0
+}

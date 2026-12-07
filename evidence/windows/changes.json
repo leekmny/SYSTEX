@@ -1,0 +1,230 @@
+{
+  "id": "f9f1893a88014f458b6d8d636e491b7e",
+  "kind": "compare",
+  "label": "변경 전후 비교",
+  "status": "completed",
+  "source_kind": "synthetic_fixture",
+  "created_at": "2026-12-07T05:10:07.219+00:00",
+  "finished_at": "2026-12-07T05:10:07.234+00:00",
+  "app_version": "1.0.0",
+  "architecture": "AMD64",
+  "runtime_os": "Windows",
+  "config": {
+    "after": "7e3d29fc75294026bb5e7b592a4ecd4c",
+    "after_sha256": "03dd50ba0ed8574f860a4134c9cfdbc47a952c8690ef6834195d258ce8ab1e4c",
+    "before": "52258eb225cb46f99bc243ea22f9fabf",
+    "before_sha256": "341e4a18f77e138252150abcd8fa5ce9a643193e28395bac0a11cb2380b32ee2"
+  },
+  "config_sha256": "1c11350f7176e116313d28c58f0b63a304a3580be7604660bfb7d03da7b04a7f",
+  "payload": {
+    "after": {
+      "architecture": "aarch64",
+      "asset_id": "asset-100",
+      "created_at": "2026-05-02T09:00:00+09:00",
+      "imported_at": "2026-12-07T05:10:07.196068+00:00",
+      "os_family": "linux",
+      "os_version": "debian-12",
+      "schema_version": "1",
+      "snapshot_id": "snap-101",
+      "source_kind": "synthetic_fixture"
+    },
+    "after_sha256": "4596255009da1da6469db671108d63bf8ac9d74adff927a9b5805d4ecc6b6f7f",
+    "app_rss_bytes_at_finish": 35401728,
+    "before": {
+      "architecture": "aarch64",
+      "asset_id": "asset-100",
+      "created_at": "2026-05-01T09:00:00+09:00",
+      "imported_at": "2026-12-07T05:10:07.156407+00:00",
+      "os_family": "linux",
+      "os_version": "debian-12",
+      "schema_version": "1",
+      "snapshot_id": "snap-100",
+      "source_kind": "synthetic_fixture"
+    },
+    "before_sha256": "fb6b3624ada084b9f9db655e7dbc9dfe52af25e2c3cd24c76c72d24bc71cff36",
+    "changed_at": null,
+    "changes": [
+      {
+        "after_evidence_ids": [
+          "E004"
+        ],
+        "after_status": "fail",
+        "before_evidence_ids": [
+          "E004"
+        ],
+        "before_status": "pass",
+        "check_id": "LNX-03",
+        "title": "감사 서비스 상태"
+      }
+    ],
+    "comparable": true,
+    "compared": 5,
+    "excluded": [
+      {
+        "after_evidence_ids": [
+          "M001"
+        ],
+        "after_status": "not_applicable",
+        "before_evidence_ids": [
+          "M001"
+        ],
+        "before_status": "not_applicable",
+        "check_id": "WIN-01",
+        "title": "도메인 프로필 방화벽"
+      },
+      {
+        "after_evidence_ids": [
+          "M001"
+        ],
+        "after_status": "not_applicable",
+        "before_evidence_ids": [
+          "M001"
+        ],
+        "before_status": "not_applicable",
+        "check_id": "WIN-02",
+        "title": "로그온 실패 감사"
+      },
+      {
+        "after_evidence_ids": [
+          "M001"
+        ],
+        "after_status": "not_applicable",
+        "before_evidence_ids": [
+          "M001"
+        ],
+        "before_status": "not_applicable",
+        "check_id": "WIN-03",
+        "title": "이벤트 로그 서비스 상태"
+      },
+      {
+        "after_evidence_ids": [
+          "M001"
+        ],
+        "after_status": "not_applicable",
+        "before_evidence_ids": [
+          "M001"
+        ],
+        "before_status": "not_applicable",
+        "check_id": "WIN-04",
+        "title": "공유 자원의 게스트 쓰기"
+      }
+    ],
+    "reason": "두 자료의 생성 시각 사이에 관측값이 달라진 항목을 표시합니다. 정확한 변경 시각은 미상입니다.",
+    "scope": "동일 자산·프로필에서 양쪽 모두 값이 확정된 항목",
+    "source_evidence": {
+      "after": {
+        "E001": {
+          "field": "baseline_reviewed",
+          "kind": "fact",
+          "pointer": "/facts/0",
+          "source": "review_record",
+          "value": true
+        },
+        "E002": {
+          "field": "apparmor_profile_enforcing",
+          "kind": "fact",
+          "pointer": "/facts/1",
+          "source": "policy_export",
+          "value": true
+        },
+        "E003": {
+          "field": "journal_persistent",
+          "kind": "fact",
+          "pointer": "/facts/2",
+          "source": "audit_export",
+          "value": true
+        },
+        "E004": {
+          "field": "auditd_active",
+          "kind": "fact",
+          "pointer": "/facts/3",
+          "source": "service_export",
+          "value": false
+        },
+        "E005": {
+          "field": "export_other_write",
+          "kind": "fact",
+          "pointer": "/facts/4",
+          "source": "access_export",
+          "value": false
+        },
+        "M001": {
+          "field": "os_family",
+          "kind": "scope",
+          "pointer": "/os_family",
+          "value": "linux"
+        },
+        "M002": {
+          "field": "os_version",
+          "kind": "scope",
+          "pointer": "/os_version",
+          "value": "debian-12"
+        },
+        "M003": {
+          "field": "facts_count",
+          "kind": "inventory",
+          "pointer": "/facts",
+          "value": 5
+        }
+      },
+      "before": {
+        "E001": {
+          "field": "baseline_reviewed",
+          "kind": "fact",
+          "pointer": "/facts/0",
+          "source": "review_record",
+          "value": true
+        },
+        "E002": {
+          "field": "apparmor_profile_enforcing",
+          "kind": "fact",
+          "pointer": "/facts/1",
+          "source": "policy_export",
+          "value": true
+        },
+        "E003": {
+          "field": "journal_persistent",
+          "kind": "fact",
+          "pointer": "/facts/2",
+          "source": "audit_export",
+          "value": true
+        },
+        "E004": {
+          "field": "auditd_active",
+          "kind": "fact",
+          "pointer": "/facts/3",
+          "source": "service_export",
+          "value": true
+        },
+        "E005": {
+          "field": "export_other_write",
+          "kind": "fact",
+          "pointer": "/facts/4",
+          "source": "access_export",
+          "value": false
+        },
+        "M001": {
+          "field": "os_family",
+          "kind": "scope",
+          "pointer": "/os_family",
+          "value": "linux"
+        },
+        "M002": {
+          "field": "os_version",
+          "kind": "scope",
+          "pointer": "/os_version",
+          "value": "debian-12"
+        },
+        "M003": {
+          "field": "facts_count",
+          "kind": "inventory",
+          "pointer": "/facts",
+          "value": 5
+        }
+      }
+    },
+    "total_elapsed_seconds": 0.0
+  },
+  "output_sha256": "8c31111f67577664b585e005fe86a17fcd78fa3066c8d3f09bc559d054d8a181",
+  "stop_requested": 0
+}

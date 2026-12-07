@@ -1,0 +1,137 @@
+{
+  "id": "0efc32c7f5414cfa942e36a5f21d4fde",
+  "kind": "lab",
+  "label": "parser · v2",
+  "status": "completed",
+  "source_kind": "educational_model",
+  "created_at": "2026-12-07T05:10:07.786+00:00",
+  "finished_at": "2026-12-07T05:10:08.240+00:00",
+  "app_version": "1.0.0",
+  "architecture": "AMD64",
+  "runtime_os": "Windows",
+  "config": {
+    "cases": 96,
+    "seconds": 8.0,
+    "seed": 42,
+    "target": "parser",
+    "version": "v2"
+  },
+  "config_sha256": "3e5c77adeecc1fc117b805cfca58fac466a6f1b63c3af200ec794d38c55fee59",
+  "payload": {
+    "app_rss_bytes_at_finish": 36085760,
+    "architecture": "AMD64",
+    "branch_coverage": null,
+    "budget": {
+      "cases": 96,
+      "max_input_bytes": 512,
+      "max_relation_pairs": 9,
+      "max_state_steps": 12,
+      "seconds": 8.0,
+      "seed": 42
+    },
+    "config_sha256": "ced69a66a4a6f4aaa41b904ab0c9e0de0518ad4cd68d3c266814369f6c4a0504",
+    "elapsed_seconds": 0.4540000000015425,
+    "engine_version": "systex-lab/1",
+    "evidence": {
+      "L001": {
+        "case": 1,
+        "check_id": "label_set",
+        "expected": [
+          "audit",
+          "log",
+          "trace"
+        ],
+        "input_sha256": "dbe7c6dcad39dbd8ac24954ed7533e53cd474db8196392e2136f122da6e91c4e",
+        "method": "generation",
+        "observed": [
+          "audit",
+          "log",
+          "trace"
+        ],
+        "original_input": {
+          "labels": [
+            "audit",
+            "TRACE",
+            "audit",
+            " audit",
+            " audit",
+            " trace",
+            " audit",
+            "log",
+            "audit",
+            "audit"
+          ]
+        }
+      },
+      "L002": {
+        "case": 3,
+        "check_id": "input_rejection",
+        "expected": "rejected",
+        "input_sha256": "ca0ac56d6ae4097e20a3a533e5c158eef30448c1531a5018cd486f7a45b79b71",
+        "method": "mutation",
+        "observed": "rejected",
+        "original_input": {
+          "labels": [
+            "trace",
+            "trace",
+            " trace",
+            " trace",
+            "log",
+            "LOG",
+            " log",
+            "log",
+            " audit",
+            "unlisted"
+          ]
+        }
+      }
+    },
+    "executed": 96,
+    "expected_rejections": 11,
+    "findings": [],
+    "input_corpus_sha256": "02d9cd70a23cc80d658ed9665b2366fcfd98d7bb6c44055f71c5b4e53b73878e",
+    "methods": {
+      "generation": 64,
+      "mutation": 32,
+      "state_generation": 0
+    },
+    "observations_sha256": "2901f073e36070fe498532899ada1add1b9d983cf68e5e0be9960b2b090a9a6e",
+    "peak_rss_bytes": 34123776,
+    "profile": "bundled_educational",
+    "python": "3.11.18",
+    "results": [
+      {
+        "check_id": "label_set",
+        "evidence_ids": [
+          "L001"
+        ],
+        "label": "정규화한 표시 이름",
+        "status": "pass",
+        "tested": 85
+      },
+      {
+        "check_id": "input_rejection",
+        "evidence_ids": [
+          "L002"
+        ],
+        "label": "형식 오류 입력 거부",
+        "status": "pass",
+        "tested": 11
+      }
+    ],
+    "run_id": "0efc32c7f5414cfa942e36a5f21d4fde",
+    "runtime_os": "Windows",
+    "seed": 42,
+    "source_kind": "educational_model",
+    "status": "completed",
+    "target_id": "parser",
+    "target_version": "v2",
+    "total_elapsed_seconds": 0.4540000000015425,
+    "unique_findings": 0,
+    "valid": 85,
+    "valid_ratio": 0.8854166666666666,
+    "violations": 0
+  },
+  "output_sha256": "66d89b607f39b18caeadf5dd1000d1c2edc91135a8d00e25f5ebf99ca52aaaed",
+  "stop_requested": 0
+}

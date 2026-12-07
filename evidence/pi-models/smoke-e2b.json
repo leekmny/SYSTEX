@@ -1,0 +1,149 @@
+{
+  "experiment": "one_observation_smoke",
+  "scope": "CFG-01",
+  "source_kind": "synthetic_fixture",
+  "input_sha256": "27b96d25711afe61ae6c9e2d9bd42cb67ea6c7c1ff6a4d04b1894f813b509fa8",
+  "file_id": "223",
+  "analysis": {
+    "model": "e2b",
+    "status": "completed",
+    "reason": null,
+    "annotations": [
+      {
+        "check_id": "CFG-01",
+        "errors": [],
+        "answer": {
+          "check_id": "CFG-01",
+          "evidence_ids": [
+            "M001",
+            "M002"
+          ],
+          "explanation": "범위 적용 불가함(outside_scope)으로 관측됨.",
+          "uncertainty": "outside_scope"
+        },
+        "attempt_history": [
+          {
+            "status": "valid",
+            "seconds": 12.372780127000624,
+            "response_sha256": "6903e033f3b2050651df983ce920d42d8b35e7beb3bcbad6a5f2bc211ed1e99c",
+            "timings": {
+              "prompt_n": 165,
+              "prompt_ms": 1806.419,
+              "predicted_n": 70,
+              "predicted_ms": 10560.563
+            }
+          }
+        ],
+        "input_tokens": 165,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        },
+        "output_tokens": 70
+      }
+    ],
+    "manifest": {
+      "repository": "llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic-GGUF",
+      "revision": "e16997210b96c34c4dbd61a452765819db5f0c0e",
+      "filename": "gemma-4-E2B-it-ultra-uncensored-heretic-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "size_bytes": 3427879136,
+      "sha256": "b458a896b652de933a587a660c21a4b2516f936934db328ae44bbad7a4518ac5",
+      "card_license": "apache-2.0",
+      "parameters": {
+        "context": 2048,
+        "input_tokens": 1024,
+        "output_tokens": 192,
+        "threads": 4,
+        "parallel": 1,
+        "request_seconds": 600,
+        "temperature": 0,
+        "seed": 42,
+        "enable_thinking": false,
+        "warmup": false
+      },
+      "runtime_version": "version: 1.1.0-dev (build 1, commit 59b716523)\nbuilt with Clang 22.1.8 for Linux aarch64",
+      "chat_template": "GGUF metadata (jinja)",
+      "chat_template_sha256": "cb23dde3c1830a9fa8f2834d1951ec1c3055667b9007a126785872e922435d49"
+    },
+    "input_sha256": "3192a7747a4219c032f1c64826f11dce3eb5382a2de099c1bda294d665580fb7",
+    "observations": [
+      {
+        "check_id": "CFG-01",
+        "field": "baseline_reviewed",
+        "status": "not_applicable",
+        "evidence": [
+          {
+            "id": "M001",
+            "value": "windows",
+            "kind": "scope"
+          },
+          {
+            "id": "M002",
+            "value": "outside_supported_versions",
+            "kind": "scope"
+          }
+        ],
+        "criterion": true
+      }
+    ],
+    "config_sha256": "fc36e2c263d2f9631bc6f9f3c4590cd5f14522f1bbf91bde55308f0d7bd18748",
+    "inference_device": "Raspberry Pi 5 Model B Rev 1.1",
+    "runtime_os": "Linux",
+    "architecture": "aarch64",
+    "metrics": {
+      "attempts": 1,
+      "valid_responses": 1,
+      "exact_evidence": 1,
+      "matched_uncertainty": 1,
+      "retries": 0,
+      "inference_seconds": 12.372780127000624,
+      "load_seconds": 6.8972158560000025,
+      "model_peak_rss_bytes": 5008408576,
+      "energy_joules": null,
+      "elapsed_seconds": 56.7399969119997,
+      "app_peak_rss_bytes": 42663936
+    },
+    "model_unloaded": true,
+    "output_sha256": "df3e8e72f58d59dbc0ec73bb3e83dbb6ee13850a1d85b1cb66460e52d77482da"
+  },
+  "environment_before": {
+    "time_unix": 1796620947.9569366,
+    "load_1m_5m_15m": [
+      7.681640625,
+      7.1826171875,
+      4.63671875
+    ],
+    "memory_available": 9841852416,
+    "swap_used": 1340588032,
+    "other_llama_server": [
+      {
+        "pid": 14292,
+        "parent_pid": 4302,
+        "rss": 5261000704,
+        "cpu_seconds": 2050.59
+      }
+    ],
+    "temperature_c": 66.65
+  },
+  "environment_after": {
+    "time_unix": 1796621004.7172608,
+    "load_1m_5m_15m": [
+      6.3779296875,
+      6.91650390625,
+      4.6943359375
+    ],
+    "memory_available": 9854992384,
+    "swap_used": 1330839552,
+    "other_llama_server": [
+      {
+        "pid": 14292,
+        "parent_pid": 4302,
+        "rss": 5261230080,
+        "cpu_seconds": 2196.7000000000003
+      }
+    ],
+    "temperature_c": 66.65
+  }
+}

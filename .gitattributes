@@ -1,0 +1,7 @@
+# Keep source portable, and keep experiment inputs and signed-off output bytes exact.
+* text=auto eol=lf
+*.png binary
+SYSTEX_Codex_Astra_PROMPT.md -text whitespace=cr-at-eol
+examples/** -text whitespace=cr-at-eol
+evaluation/** -text whitespace=cr-at-eol
+evidence/** -text whitespace=cr-at-eol

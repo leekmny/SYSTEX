@@ -1,0 +1,1673 @@
+{
+  "id": "92c787ab4ae44120b243ec84678aa5b6",
+  "kind": "lab",
+  "label": "policy · v1",
+  "status": "completed",
+  "source_kind": "educational_model",
+  "created_at": "2026-12-07T05:10:08.718+00:00",
+  "finished_at": "2026-12-07T05:10:09.208+00:00",
+  "app_version": "1.0.0",
+  "architecture": "AMD64",
+  "runtime_os": "Windows",
+  "config": {
+    "cases": 96,
+    "seconds": 8.0,
+    "seed": 42,
+    "target": "policy",
+    "version": "v1"
+  },
+  "config_sha256": "1aa67452a17cb80b73671ddcf7b3d49edd8ef0917fa680906f00f0eb5800365d",
+  "payload": {
+    "app_rss_bytes_at_finish": 35704832,
+    "architecture": "AMD64",
+    "branch_coverage": null,
+    "budget": {
+      "cases": 96,
+      "max_input_bytes": 512,
+      "max_relation_pairs": 9,
+      "max_state_steps": 12,
+      "seconds": 8.0,
+      "seed": 42
+    },
+    "config_sha256": "08f7331c1800ebd6b0157b82a854710794057caef77fe1f6dc891dc2b30bd237",
+    "elapsed_seconds": 0.4850000000005821,
+    "engine_version": "systex-lab/1",
+    "evidence": {
+      "L001": {
+        "case": 1,
+        "check_id": "relation_count",
+        "expected": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3
+        ],
+        "input_sha256": "e9a8be529012102cd8a88b9b7a2b9d5f62e9c8700d7c761e4756900edbf6a1e2",
+        "method": "state_generation",
+        "observed": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          5,
+          5
+        ],
+        "original_input": {
+          "steps": [
+            [
+              "add",
+              "s0",
+              "r2"
+            ],
+            [
+              "remove",
+              "s0",
+              "r0"
+            ],
+            [
+              "add",
+              "s2",
+              "r0"
+            ],
+            [
+              "add",
+              "s2",
+              "r1"
+            ],
+            [
+              "add",
+              "s0",
+              "r0"
+            ],
+            [
+              "add",
+              "s0",
+              "r2"
+            ],
+            [
+              "add",
+              "s2",
+              "r0"
+            ],
+            [
+              "remove",
+              "s0",
+              "r1"
+            ],
+            [
+              "remove",
+              "s0",
+              "r0"
+            ],
+            [
+              "remove",
+              "s1",
+              "r1"
+            ]
+          ]
+        }
+      },
+      "L002": {
+        "case": 3,
+        "check_id": "input_rejection",
+        "expected": "rejected",
+        "input_sha256": "df420910eb335ab235083d7b942e6bb514c016900a8c26d034524727288ba4d8",
+        "method": "mutation",
+        "observed": "rejected",
+        "original_input": {
+          "steps": [
+            [
+              "add",
+              "s1",
+              "r0"
+            ],
+            [
+              "add",
+              "s1",
+              "r0"
+            ],
+            [
+              "add",
+              "s1",
+              "r0"
+            ],
+            "unlisted"
+          ]
+        }
+      },
+      "L003": {
+        "case": 4,
+        "check_id": "relation_count",
+        "expected": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3
+        ],
+        "input_sha256": "c5ecceaafd9d5db6bfadd24da2fad159eaf8ebaf878646d5fc5598e417370059",
+        "method": "state_generation",
+        "observed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3
+        ],
+        "original_input": {
+          "steps": [
+            [
+              "remove",
+              "s0",
+              "r2"
+            ],
+            [
+              "remove",
+              "s2",
+              "r0"
+            ],
+            [
+              "remove",
+              "s0",
+              "r2"
+            ],
+            [
+              "remove",
+              "s2",
+              "r2"
+            ],
+            [
+              "remove",
+              "s2",
+              "r0"
+            ],
+            [
+              "add",
+              "s0",
+              "r2"
+            ],
+            [
+              "add",
+              "s1",
+              "r0"
+            ],
+            [
+              "add",
+              "s0",
+              "r1"
+            ],
+            [
+              "remove",
+              "s1",
+              "r2"
+            ]
+          ]
+        }
+      }
+    },
+    "executed": 96,
+    "expected_rejections": 11,
+    "findings": [
+      {
+        "actual": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          5,
+          5
+        ],
+        "check_id": "relation_count",
+        "dedup_key": [
+          "policy",
+          "v1",
+          "relation_count",
+          "result_mismatch"
+        ],
+        "error_type": "result_mismatch",
+        "evidence_id": "L001",
+        "expected": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3
+        ],
+        "first_case": 1,
+        "input_sha256": "e9a8be529012102cd8a88b9b7a2b9d5f62e9c8700d7c761e4756900edbf6a1e2",
+        "minimization": {
+          "attempts": 19,
+          "input_sha256": "77ac396dd23d5e9396b30856dd493b4a4768916b446d45b55715c865ad4269d3",
+          "minimal_input": {
+            "steps": [
+              [
+                "add",
+                "s2",
+                "r0"
+              ],
+              [
+                "add",
+                "s2",
+                "r0"
+              ]
+            ]
+          },
+          "status": "one_minimal_by_row_deletion"
+        },
+        "occurrences": 26,
+        "original_input": {
+          "steps": [
+            [
+              "add",
+              "s0",
+              "r2"
+            ],
+            [
+              "remove",
+              "s0",
+              "r0"
+            ],
+            [
+              "add",
+              "s2",
+              "r0"
+            ],
+            [
+              "add",
+              "s2",
+              "r1"
+            ],
+            [
+              "add",
+              "s0",
+              "r0"
+            ],
+            [
+              "add",
+              "s0",
+              "r2"
+            ],
+            [
+              "add",
+              "s2",
+              "r0"
+            ],
+            [
+              "remove",
+              "s0",
+              "r1"
+            ],
+            [
+              "remove",
+              "s0",
+              "r0"
+            ],
+            [
+              "remove",
+              "s1",
+              "r1"
+            ]
+          ]
+        },
+        "other_cases": [
+          {
+            "case": 2,
+            "input_sha256": "e034b6216748686054ad5f5d80cff4d36a2fe6424749186dba34ae51f6aa6d4e",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 5,
+            "input_sha256": "fda6e917715062b8c74eead2231bef2bb789fccac3a4065da6ad7fa38ddeb277",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 6,
+            "input_sha256": "13609456fd5de6a01aa0dff7d33b7c25f117a3c5ca201ab80fadd78fca892dab",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 8,
+            "input_sha256": "21029e127a898392679048d3ee7820d71f86660213f758f4eb9c98f5a33a830d",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 9,
+            "input_sha256": "53ca7ece790a1799371668b69878dd47763784bfe81312dda124da2987b5c913",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 11,
+            "input_sha256": "e0bc73c86c0e458760e8a84b9dd36cb6c66fe0c8232cbb9f80583ed352e94d34",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 19,
+            "input_sha256": "01b992dd4617c0d47e0015977113af275037b7074bfdb554dee1c5b2ff698821",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 20,
+            "input_sha256": "977e4e697f6493441c809cb36952d4126ea9806ba7a3c9312838850be4a2b89e",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 23,
+            "input_sha256": "d4c92f73defccc08a7e5a35e6e9a5e3b5204c1c50562e1009dbfb9af32db1557",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 24,
+            "input_sha256": "fd8dbb6a16d61ad90b377d46d79dc897a00859f1112bca6247400858e16465f2",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 28,
+            "input_sha256": "84bae13680654c3eb3437ef4ff065f35a0c91360c54f446084181998076f04c8",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 34,
+            "input_sha256": "1f4960c4fccba7976e6a0c0954e0eb9c764e27b478800da9074c38de2e045a29",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 35,
+            "input_sha256": "4f1566a5528b03b3f878194b42a7a96e04488612703a30a07a1ff4aff72851e0",
+            "original_input": {
+              "steps": [
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 36,
+            "input_sha256": "df7dbdf3790f3769bbdf24fa2227db353bdd58e93d07873d3412a527bdd88c04",
+            "original_input": {
+              "steps": [
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 45,
+            "input_sha256": "a7b8dd8c720c4521eda9c5826bf727fd218b8d7e53835648885ae3a28161b783",
+            "original_input": {
+              "steps": [
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 49,
+            "input_sha256": "13a5bf3da3a452886ba09e3b25a49e7dc5c8c17e71511ae47e5c6ba62c1c4b06",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 53,
+            "input_sha256": "e4d52374c30caa097298039d14ce39fe40f8d52b99c51e02cf18e491373d93a9",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 54,
+            "input_sha256": "3d37f8a8323fc2943f89d9def07d7e1599a2ca5b2521a4373b46dc09caf19bc0",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 55,
+            "input_sha256": "8be88abf61eb27e0da79136e37db73293753d1881f351e4cc6662e241a39d45d",
+            "original_input": {
+              "steps": [
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 59,
+            "input_sha256": "eccd10ee59ef08a0e843355747aa84fed5ca74d6fd824748746cd07cb78c2555",
+            "original_input": {
+              "steps": [
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 60,
+            "input_sha256": "9862c3cf06787a008155fe4d7b3c7c753bd95981c08d6affa0d05b2111b2ee46",
+            "original_input": {
+              "steps": [
+                [
+                  "remove",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 63,
+            "input_sha256": "5b5a17fb11caa70607e65db90c2dc2e688acd871ad79b76cf3ec01b9823611e1",
+            "original_input": {
+              "steps": [
+                [
+                  "remove",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 92,
+            "input_sha256": "17f3e2d4e6c6b6562700033d66b2fbaf4211b0fa56778a6b474b640098f53d98",
+            "original_input": {
+              "steps": [
+                [
+                  "remove",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r1"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s2",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r2"
+                ],
+                [
+                  "remove",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "remove",
+                  "s0",
+                  "r1"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 95,
+            "input_sha256": "cbb6e7aef027d5f29a970766ec87d1a4802644c46687d297b16f143cc9c3b621",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ]
+              ]
+            }
+          },
+          {
+            "case": 96,
+            "input_sha256": "112bb8a0eed5fac40cee2076fa897e41f79f0647c19c4ecbb325a0b12758cac7",
+            "original_input": {
+              "steps": [
+                [
+                  "add",
+                  "s0",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s1",
+                  "r0"
+                ],
+                [
+                  "add",
+                  "s2",
+                  "r1"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r2"
+                ],
+                [
+                  "add",
+                  "s0",
+                  "r0"
+                ]
+              ]
+            }
+          }
+        ],
+        "reproduction": {
+          "attempted": 2,
+          "reproduced": 2
+        }
+      }
+    ],
+    "input_corpus_sha256": "b617fab98e9a67200b63d72ae0bb3a33ef54d2134c726e9606faa4067a08cfb3",
+    "methods": {
+      "generation": 0,
+      "mutation": 32,
+      "state_generation": 64
+    },
+    "observations_sha256": "1e5e59ca2aaf8950df4a15ffa24d172b0184a5e7d5eba8f00f561620578ccdeb",
+    "peak_rss_bytes": 34279424,
+    "profile": "bundled_educational",
+    "python": "3.11.18",
+    "results": [
+      {
+        "check_id": "relation_count",
+        "evidence_ids": [
+          "L001",
+          "L003"
+        ],
+        "label": "관계 표시 건수",
+        "status": "fail",
+        "tested": 85
+      },
+      {
+        "check_id": "input_rejection",
+        "evidence_ids": [
+          "L002"
+        ],
+        "label": "형식 오류 입력 거부",
+        "status": "pass",
+        "tested": 11
+      }
+    ],
+    "run_id": "92c787ab4ae44120b243ec84678aa5b6",
+    "runtime_os": "Windows",
+    "seed": 42,
+    "source_kind": "educational_model",
+    "status": "completed",
+    "target_id": "policy",
+    "target_version": "v1",
+    "total_elapsed_seconds": 0.4850000000005821,
+    "unique_findings": 1,
+    "valid": 85,
+    "valid_ratio": 0.8854166666666666,
+    "violations": 26
+  },
+  "output_sha256": "426b2143b98716e30f73bef53d2cd4abd8b420aa53172f87901789feffc074e0",
+  "stop_requested": 0
+}

@@ -1,0 +1,84 @@
+{
+  "execution_device": "Raspberry Pi 5 Model B Rev 1.1",
+  "input_order": [
+    {
+      "id": "203",
+      "sha256": "0e892dd58be7edbd214f875e01adb331d6ebe300ac959bab212db57c9ba5143e"
+    },
+    {
+      "id": "206",
+      "sha256": "36682092457355ac116ce0ea56244710ac4205e3b9a9e78cf68b1a0ae378494a"
+    },
+    {
+      "id": "214",
+      "sha256": "717d90e210b300a310a4c62117786043ce7d44a6f5047658f5a17a450267b3e9"
+    },
+    {
+      "id": "217",
+      "sha256": "df4ade36127b62619bdd1c2b552cef7a5e39efa806fbdf9edc3ac43fbb655fce"
+    },
+    {
+      "id": "223",
+      "sha256": "27b96d25711afe61ae6c9e2d9bd42cb67ea6c7c1ff6a4d04b1894f813b509fa8"
+    },
+    {
+      "id": "226",
+      "sha256": "4318f93105da90b404ac5a339fc69065f28174ae95247ce63777eddc3bd7b7cc"
+    },
+    {
+      "id": "228",
+      "sha256": "3d378f42a9e6c66c24b0afa2140e066e620d08799aab2d6718bdb58d6218042b"
+    },
+    {
+      "id": "230",
+      "sha256": "429c5c49d48fe5d031e624e27e6d04622704f7daa0629b50fa5960b96b400ef9"
+    }
+  ],
+  "snapshot_checks": "one per snapshot, eligible_rule_ids[index % count], index starts at zero, OS family only",
+  "lab_checks": "first registered target contract",
+  "lab_targets": [
+    "parser",
+    "policy"
+  ],
+  "lab_versions": [
+    "v1",
+    "v2"
+  ],
+  "lab_cases": 96,
+  "lab_seed": 42,
+  "model_arms": [
+    "none",
+    "e2b",
+    "e4b"
+  ],
+  "planned_per_model": 12,
+  "modes": [
+    "equal_time",
+    "equal_cases"
+  ],
+  "seconds_per_model_equal_time": 180,
+  "model_parameters": {
+    "context": 2048,
+    "input_tokens": 1024,
+    "output_tokens": 192,
+    "threads": 4,
+    "parallel": 1,
+    "request_seconds": 600,
+    "temperature": 0,
+    "seed": 42,
+    "enable_thinking": false,
+    "warmup": false
+  },
+  "runtime": "version: 1.1.0-dev (build 1, commit 59b716523)\nbuilt with Clang 22.1.8 for Linux aarch64",
+  "measured_binary_sha256": "ce6f299bcf124d42fef0089cfb7375e33cd70a25459e19040a73e5160e29e3d5",
+  "engine_sha256": {
+    "models": "911a79cd1b0ef5d39cc490ee44464538bf7829283c3d6e264ec8a53709a81514",
+    "benchmark": "6a9eaeb04ab982390c2a9cfc4c669cd3b4900711ab85289d6c87184344250190",
+    "service": "071ee079560095e1d78eee064dfbe5f1c5789249c9d8cb126c3da7c65a577add",
+    "store": "7c4169652766a45bff3d1857eb9b646f6b43ccb860b79f99bef9b92f3423c752",
+    "diagnostics": "4cac5d660e8a20437d599c6671d4efabccfca7ffb21ff9f6d497ca18caf902c6",
+    "lab": "4606348005368ba19e36e84c8c66bf9266f5e4d95ee04dc04e4401d256dd7c62",
+    "lab_worker": "418b47c27fb7df95b6b06df5ed70be4a9b152891e8353b57d583d971a8f5915f"
+  },
+  "manifest_sha256": "6da08c5728be7c92d7fd7d8b1d90f14b98b664eb54c7ad92381d1cbc2792d675"
+}

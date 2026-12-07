@@ -1,0 +1,115 @@
+{
+  "runtime": {
+    "runtime_os": "Windows",
+    "architecture": "AMD64",
+    "python": "3.11.18",
+    "version": "1.0.0",
+    "app_rss_bytes": 36298752,
+    "offline": true,
+    "selected_model": null,
+    "inference_device": null,
+    "supported_versions": {
+      "linux": [
+        "debian-12",
+        "debian-13",
+        "ubuntu-24.04"
+      ],
+      "windows": [
+        "11-23H2",
+        "11-24H2"
+      ]
+    },
+    "energy_wh": null
+  },
+  "runs": {
+    "linux-before": {
+      "id": "52258eb225cb46f99bc243ea22f9fabf",
+      "kind": "diagnosis",
+      "output_sha256": "341e4a18f77e138252150abcd8fa5ce9a643193e28395bac0a11cb2380b32ee2"
+    },
+    "linux-after": {
+      "id": "7e3d29fc75294026bb5e7b592a4ecd4c",
+      "kind": "diagnosis",
+      "output_sha256": "03dd50ba0ed8574f860a4134c9cfdbc47a952c8690ef6834195d258ce8ab1e4c"
+    },
+    "windows": {
+      "id": "abfd3858a72e4ccd92c4cca67e117534",
+      "kind": "diagnosis",
+      "output_sha256": "275743f196c030ea366bbb870c22b1fd1cd0a82b77b60e035a0262200b52ca38"
+    },
+    "changes": {
+      "id": "f9f1893a88014f458b6d8d636e491b7e",
+      "kind": "compare",
+      "output_sha256": "8c31111f67577664b585e005fe86a17fcd78fa3066c8d3f09bc559d054d8a181"
+    },
+    "diagnosis-replay": {
+      "id": "056628b635024a5da18ba7c9c082f3e4",
+      "kind": "replay",
+      "output_sha256": "0be2119827a52a24307b305eaec2c81066dab12ec6252580a219ecd510cb1f54"
+    },
+    "parser-v1": {
+      "id": "48c5ebfb26494561b658ee1c8edb0bf5",
+      "kind": "lab",
+      "output_sha256": "c8e7f9575243490967f126804dd2f040a81db2738e5bca4fe68e8950cfc5102c"
+    },
+    "parser-v2": {
+      "id": "0efc32c7f5414cfa942e36a5f21d4fde",
+      "kind": "lab",
+      "output_sha256": "66d89b607f39b18caeadf5dd1000d1c2edc91135a8d00e25f5ebf99ca52aaaed"
+    },
+    "parser-replay": {
+      "id": "8c59d7fc18144c7e9f126f8c3e85303b",
+      "kind": "replay",
+      "output_sha256": "33738e0409776c4912914b8d0fd4cf9cdac9a116b282c34871648c9dc3adcc0b"
+    },
+    "parser-changes": {
+      "id": "18bb426de97d4b5c9371cbee822b2339",
+      "kind": "compare",
+      "output_sha256": "2ffdebb2f92d4acbc012ef16bc73b6b660d510708e01e7e93be589d8f3b99651"
+    },
+    "policy-v1": {
+      "id": "92c787ab4ae44120b243ec84678aa5b6",
+      "kind": "lab",
+      "output_sha256": "426b2143b98716e30f73bef53d2cd4abd8b420aa53172f87901789feffc074e0"
+    },
+    "policy-v2": {
+      "id": "3263db5549c749a1be471132bfc30a4e",
+      "kind": "lab",
+      "output_sha256": "0b521d5a36ade6dbd9b0c5cfbec08ad14b72fd698e5e2816dcaf5dd48baa6d35"
+    },
+    "policy-replay": {
+      "id": "7059f3942d384ba2bac523ac3626841d",
+      "kind": "replay",
+      "output_sha256": "93a473273cb11041e9f392025a59f3af30ee41af123680910e9b5c6092d3eece"
+    },
+    "policy-changes": {
+      "id": "1cad8509b9734f4bbf4a97ffdb63c09c",
+      "kind": "compare",
+      "output_sha256": "3c44b648bd87d2161b49a2b950610f5e84362a6cf74872941a554f458dc521ed"
+    },
+    "evaluation": {
+      "id": "b0e8b2b09d94474db1b1f0ccaea8ee85",
+      "kind": "evaluation",
+      "output_sha256": "d4ba59d39123b5839faac15d17bb1d3c12cca639184e2e0d4495d93954773b45"
+    }
+  },
+  "files_sha256": {
+    "changes.json": "842b8f26ceab9b7adb05f3abc2e029f0fa6084ed12f6ff4521453107aebd88b3",
+    "diagnosis-replay.json": "0ae2b4cb3f1267ca7046dc16809e923078e485dea15dd6e7609e7d98dfca93dd",
+    "diagnosis.csv": "a450a5e1b19934125d60f628c251e94966a221d335dfcbbef33fda79f4f7acd0",
+    "diagnosis.html": "a37115abbefbeb712dec700136713a82b3bacce74bc875f02e5fe3ed789c5488",
+    "diagnosis.md": "319f393bb319b3a42352178161be21a06d0897bdd4dfe48d11c6c7d4dda6fb83",
+    "evaluation.json": "a576b48ffb3fe0433273fab611eaaba5298f82f1c2916351987e55929927c4b6",
+    "linux-after.json": "62b9273739d7390bf4f12c2f16a1a53749ace539875e1f685f953a9c162a2176",
+    "linux-before.json": "1f71cc77b23571e7b1dca7b7e4518aa021440f64568dfb0d4a3bed18ef50ee6b",
+    "parser-changes.json": "f3c547e4857ffe3bcc21d5404314726b0015d6bdef19e0971a83e557b2bd470f",
+    "parser-replay.json": "2cd953149b37f504b6d217aeb620ffae34837c0bd5d8e6aa5a202b563c54c926",
+    "parser-v1.json": "0155194e0a1f869d14c97f3cfc19c1392e1a6b701b0208de1b40adecae1ff335",
+    "parser-v2.json": "bcf5f9955f87a23df0c57ab0b2bb90df84202e20a32cee9b571156c55af240c1",
+    "policy-changes.json": "8a74b95932ef0d6546295b06419537ef28af235e6e96fbb0d81d0fe71c25651c",
+    "policy-replay.json": "6d1fa6b3b7e44b064730882066573115a7baa91375fb06ee8f765aad28c3f640",
+    "policy-v1.json": "c8eb4c303e45855410eeacbdee685dcbc023be603f010e4773ca4ebe7cb7e62b",
+    "policy-v2.json": "fea25264b8235d78bde7dcb52e6e57c53cbbd9ca130780b470dcdfd7d603d9db",
+    "windows.json": "dac59a4caf23002c0ecc9d9783e5b3ca2e1af03d5b1edce8451ee099b84cf172"
+  }
+}

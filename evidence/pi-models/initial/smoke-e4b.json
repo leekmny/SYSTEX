@@ -1,0 +1,129 @@
+{
+  "experiment": "one_observation_smoke",
+  "scope": "CFG-01",
+  "source_kind": "synthetic_fixture",
+  "input_sha256": "27b96d25711afe61ae6c9e2d9bd42cb67ea6c7c1ff6a4d04b1894f813b509fa8",
+  "file_id": "223",
+  "analysis": {
+    "model": "e4b",
+    "status": "error",
+    "reason": "모델 실행의 시간 제한을 초과했습니다.",
+    "annotations": [
+      {
+        "check_id": "CFG-01",
+        "errors": [
+          "이 검사의 생성 시간 제한을 초과했습니다."
+        ],
+        "answer": null,
+        "attempt_history": [
+          {
+            "status": "timeout",
+            "seconds": 150.10767137700077,
+            "response_sha256": null
+          }
+        ],
+        "input_tokens": 229
+      }
+    ],
+    "manifest": {
+      "repository": "spale04/gemma-4-E4B-it-heretic-GGUF",
+      "revision": "983b679f9013283cb43489ba58cbebad10d816fa",
+      "filename": "gemma-4-E4B-it-heretic-Q4_K_M-imat.gguf",
+      "quantization": "Q4_K_M-imat",
+      "size_bytes": 5302268832,
+      "sha256": "a90a897c1615b75c99e8af8864389c1bef81d136899515bf5a84f7bff85bd351",
+      "card_license": "apache-2.0",
+      "parameters": {
+        "context": 2048,
+        "input_tokens": 1024,
+        "output_tokens": 192,
+        "threads": 4,
+        "parallel": 1,
+        "request_seconds": 150,
+        "temperature": 0,
+        "seed": 42
+      },
+      "runtime_version": "version: 1.1.0-dev (build 1, commit 59b716523)\nbuilt with Clang 22.1.8 for Linux aarch64",
+      "chat_template": "GGUF metadata (jinja)",
+      "chat_template_sha256": "603a42db292c25278e9b23d94c7abbe77453f13e26a053c43c5c2f900b4136f7"
+    },
+    "input_sha256": "3192a7747a4219c032f1c64826f11dce3eb5382a2de099c1bda294d665580fb7",
+    "observations": [
+      {
+        "check_id": "CFG-01",
+        "field": "baseline_reviewed",
+        "status": "not_applicable",
+        "evidence": [
+          {
+            "id": "M001",
+            "value": "windows",
+            "kind": "scope"
+          },
+          {
+            "id": "M002",
+            "value": "outside_supported_versions",
+            "kind": "scope"
+          }
+        ],
+        "criterion": true
+      }
+    ],
+    "config_sha256": "2309144037030eb6335c8950ffc5ccc2196a7701a4eb79d673243c377fa948ce",
+    "inference_device": "Raspberry Pi 5 Model B Rev 1.1",
+    "runtime_os": "Linux",
+    "architecture": "aarch64",
+    "metrics": {
+      "attempts": 1,
+      "valid_responses": 0,
+      "exact_evidence": 0,
+      "matched_uncertainty": 0,
+      "retries": 0,
+      "inference_seconds": 150.10767137700077,
+      "load_seconds": 70.22567952700047,
+      "model_peak_rss_bytes": 7820181504,
+      "energy_joules": null,
+      "elapsed_seconds": 276.8416133319997,
+      "app_peak_rss_bytes": 42057728
+    },
+    "model_unloaded": true,
+    "output_sha256": "5f632484e60d3cfb3a96d947334533752ba07cf3268f1c682bacfbf3335c1502"
+  },
+  "environment_before": {
+    "time_unix": 1796620665.9723394,
+    "load_1m_5m_15m": [
+      9.28759765625,
+      7.2509765625,
+      3.78955078125
+    ],
+    "memory_available": 9910091776,
+    "swap_used": 238878720,
+    "other_llama_server": [
+      {
+        "pid": 14292,
+        "parent_pid": 4302,
+        "rss": 6183092224,
+        "cpu_seconds": 1305.6
+      }
+    ],
+    "temperature_c": 62.8
+  },
+  "environment_after": {
+    "time_unix": 1796620942.8430529,
+    "load_1m_5m_15m": [
+      8.00244140625,
+      7.23681640625,
+      4.640625
+    ],
+    "memory_available": 9832038400,
+    "swap_used": 1345060864,
+    "other_llama_server": [
+      {
+        "pid": 14292,
+        "parent_pid": 4302,
+        "rss": 5261000704,
+        "cpu_seconds": 2031.8
+      }
+    ],
+    "temperature_c": 65.0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "1520163ab5c34fb486dabbce9b67b6f4",
+  "kind": "replay",
+  "label": "재현 · parser · v1",
+  "status": "completed",
+  "source_kind": "educational_model",
+  "created_at": "2026-12-07T05:05:50.199+00:00",
+  "finished_at": "2026-12-07T05:05:50.252+00:00",
+  "app_version": "1.0.0",
+  "architecture": "aarch64",
+  "runtime_os": "Linux",
+  "config": {
+    "source_id": "60402fa86157452c8a402f8ce603a621",
+    "source_sha256": "c07fd48fc5f11b0c53bd0be5fb3574d66cf76d665ba52c4969e78b9d5ea13999"
+  },
+  "config_sha256": "c0f333b5d80389b4cce97b3dc651de796871ab30d551833ddbc2e27d28cffc05",
+  "payload": {
+    "app_rss_bytes_at_finish": 54640640,
+    "architecture": "aarch64",
+    "attempted": 1,
+    "engine_version": "systex-lab/1",
+    "reproduced": 1,
+    "results": [
+      {
+        "evidence_id": "L001",
+        "expected": [
+          "audit",
+          "log",
+          "trace"
+        ],
+        "input_sha256": "dbe7c6dcad39dbd8ac24954ed7533e53cd474db8196392e2136f122da6e91c4e",
+        "observed": [
+          "audit",
+          "audit",
+          "log",
+          "trace",
+          "trace"
+        ],
+        "outcome": "result_mismatch",
+        "reproduced": true
+      }
+    ],
+    "runtime_os": "Linux",
+    "source_run_id": "c4d2093ec82648e2bfbe9f551ffb69fb",
+    "status": "completed",
+    "total_elapsed_seconds": 0.043669616999977734
+  },
+  "output_sha256": "b0337f420df2634b60508783c8dc171c78c93d8dc3be93790cae8a2c3ce2292f",
+  "stop_requested": 0
+}

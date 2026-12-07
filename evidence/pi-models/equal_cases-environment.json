@@ -1,0 +1,26 @@
+{
+  "before": {
+    "time_unix": 1796621436.7822313,
+    "load_1m_5m_15m": [
+      3.9248046875,
+      4.3037109375,
+      4.18505859375
+    ],
+    "memory_available": 16276193280,
+    "swap_used": 134070272,
+    "other_llama_server": [],
+    "temperature_c": 67.75
+  },
+  "after": {
+    "time_unix": 1796621932.1758807,
+    "load_1m_5m_15m": [
+      3.90576171875,
+      3.87353515625,
+      3.98388671875
+    ],
+    "memory_available": 16234823680,
+    "swap_used": 132415488,
+    "other_llama_server": [],
+    "temperature_c": 67.2
+  }
+}

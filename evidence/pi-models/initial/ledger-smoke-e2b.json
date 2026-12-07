@@ -1,0 +1,110 @@
+{
+  "id": "a0e0667bf326430f8efdb5d800beffae",
+  "kind": "model",
+  "label": "Gemma 4 E2B · 단일 검사 실측",
+  "status": "error",
+  "source_kind": "synthetic_fixture",
+  "created_at": "2026-12-07T05:17:45.657+00:00",
+  "finished_at": "2026-12-07T05:17:45.664+00:00",
+  "app_version": "1.0.0",
+  "architecture": "aarch64",
+  "runtime_os": "Linux",
+  "config": {
+    "model": "e2b",
+    "observation_file_mtime_utc": "2026-12-07T05:17:32.399135+00:00",
+    "original_sha256": "9c842f12be3da31da8a0f5bedeb4a935107a24ad71d4eb0b004b67fccc957690",
+    "record_origin": "observed_smoke",
+    "selected_checks": [
+      "CFG-01"
+    ],
+    "source_id": "aaa0a61ae05d444fa54ddf95c860b801",
+    "source_sha256": "cc596a92ed05a92a7753291b6be8d3ef1f4729676da94a97db8868da30d6cf1c"
+  },
+  "config_sha256": "d82386d00300f3f9caa99b447582d9fc20ac317bf1b66156b6b0bfd019fdd5b4",
+  "payload": {
+    "annotations": [
+      {
+        "answer": null,
+        "attempt_history": [
+          {
+            "response_sha256": null,
+            "seconds": 150.12086923800052,
+            "status": "timeout"
+          }
+        ],
+        "check_id": "CFG-01",
+        "errors": [
+          "이 검사의 생성 시간 제한을 초과했습니다."
+        ],
+        "input_tokens": 229
+      }
+    ],
+    "architecture": "aarch64",
+    "config_sha256": "2309144037030eb6335c8950ffc5ccc2196a7701a4eb79d673243c377fa948ce",
+    "inference_device": "Raspberry Pi 5 Model B Rev 1.1",
+    "input_sha256": "3192a7747a4219c032f1c64826f11dce3eb5382a2de099c1bda294d665580fb7",
+    "manifest": {
+      "card_license": "apache-2.0",
+      "chat_template": "GGUF metadata (jinja)",
+      "chat_template_sha256": "cb23dde3c1830a9fa8f2834d1951ec1c3055667b9007a126785872e922435d49",
+      "filename": "gemma-4-E2B-it-ultra-uncensored-heretic-Q4_K_M.gguf",
+      "parameters": {
+        "context": 2048,
+        "input_tokens": 1024,
+        "output_tokens": 192,
+        "parallel": 1,
+        "request_seconds": 150,
+        "seed": 42,
+        "temperature": 0,
+        "threads": 4
+      },
+      "quantization": "Q4_K_M",
+      "repository": "llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic-GGUF",
+      "revision": "e16997210b96c34c4dbd61a452765819db5f0c0e",
+      "runtime_version": "version: 1.1.0-dev (build 1, commit 59b716523)\nbuilt with Clang 22.1.8 for Linux aarch64",
+      "sha256": "b458a896b652de933a587a660c21a4b2516f936934db328ae44bbad7a4518ac5",
+      "size_bytes": 3427879136
+    },
+    "metrics": {
+      "app_peak_rss_bytes": 41844736,
+      "attempts": 1,
+      "elapsed_seconds": 284.7485240390006,
+      "energy_joules": null,
+      "exact_evidence": 0,
+      "inference_seconds": 150.12086923800052,
+      "load_seconds": 81.3596473510006,
+      "matched_uncertainty": 0,
+      "model_peak_rss_bytes": 4461576192,
+      "retries": 0,
+      "valid_responses": 0
+    },
+    "model": "e2b",
+    "model_unloaded": true,
+    "observations": [
+      {
+        "check_id": "CFG-01",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "M001",
+            "kind": "scope",
+            "value": "windows"
+          },
+          {
+            "id": "M002",
+            "kind": "scope",
+            "value": "outside_supported_versions"
+          }
+        ],
+        "field": "baseline_reviewed",
+        "status": "not_applicable"
+      }
+    ],
+    "output_sha256": "563987bc27a4733e4b75dc95e6168f9296f19bfb6d778554a5be6b2116c9391b",
+    "reason": "모델 실행의 시간 제한을 초과했습니다.",
+    "runtime_os": "Linux",
+    "status": "error"
+  },
+  "output_sha256": "f595e8d86cd5c9d7ed98f348d9e88a5162a5a317ba0eed7c1939b2bc413baf0e",
+  "stop_requested": 0
+}

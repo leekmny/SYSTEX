@@ -1,0 +1,39 @@
+{
+  "readback_utc": "2026-12-07T05:23:46.830339+00:00",
+  "release": "r-32831fdb3c6c4ac9",
+  "port": 8766,
+  "bundle_sha256": "df4c4073e4a8956d9621386567d9a12d7f9450423240aa74c578324688abec09",
+  "verified_outputs": 17,
+  "exact_source_files": [
+    "scripts/deploy.py",
+    "scripts/model_prepare.py",
+    "scripts/verify_pi.py",
+    "systex/benchmark.py",
+    "systex/diagnostics.py",
+    "systex/evaluation.py",
+    "systex/lab.py",
+    "systex/lab_worker.py",
+    "systex/models.py",
+    "systex/static/app.js",
+    "systex/static/index.html",
+    "systex/static/style.css"
+  ],
+  "newline_only_source_files": [
+    "scripts/demo.py",
+    "systex/__init__.py",
+    "systex/__main__.py",
+    "systex/reports.py",
+    "systex/service.py",
+    "systex/store.py",
+    "systex/web.py"
+  ],
+  "differing_source_files": [],
+  "database": {
+    "old_release": "r-b4d6cbd902dc4f60",
+    "old_rows": 17,
+    "new_rows_at_readback": 30,
+    "matching_old_rows": 17,
+    "old_id_hashes_sha256": "42387ec51a33bd07537abb6cbea5b68c62a4a01e3bc0b762cb0c09c9b1f4893d"
+  },
+  "native_tests": "39 passed, 1 skipped, 1 warning, 8 subtests passed in 4.45s"
+}

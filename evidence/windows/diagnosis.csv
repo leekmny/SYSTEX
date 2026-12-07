@@ -1,0 +1,228 @@
+﻿실행 ID,7e3d29fc75294026bb5e7b592a4ecd4c
+자료 출처,합성 자료
+상태,completed
+시작,2026-12-07T05:10:07.196+00:00
+실행 환경,Windows / AMD64
+출력 SHA-256,03dd50ba0ed8574f860a4134c9cfdbc47a952c8690ef6834195d258ce8ab1e4c
+범위,설정 판정은 제공된 스냅샷 범위에 적용됩니다. 번들 시험은 프로젝트의 가상 데이터 모델을 측정합니다.
+
+항목,판정 또는 값,근거 ID,설명
+설정 기준 검토 기록,일치,E001,스냅샷의 값이 교육용 기준과 일치합니다.
+AppArmor 프로필 강제 모드,일치,E002,스냅샷의 값이 교육용 기준과 일치합니다.
+저널 영구 보관 설정,일치,E003,스냅샷의 값이 교육용 기준과 일치합니다.
+감사 서비스 상태,기준 불일치,E004,스냅샷의 값이 교육용 기준과 다릅니다.
+공유 자원의 기타 사용자 쓰기,일치,E005,스냅샷의 값이 교육용 기준과 일치합니다.
+도메인 프로필 방화벽,적용 제외,M001,다른 OS에 적용하는 규칙입니다.
+로그온 실패 감사,적용 제외,M001,다른 OS에 적용하는 규칙입니다.
+이벤트 로그 서비스 상태,적용 제외,M001,다른 OS에 적용하는 규칙입니다.
+공유 자원의 게스트 쓰기,적용 제외,M001,다른 OS에 적용하는 규칙입니다.
+
+기록 위치,값 (JSON)
+/id,"""7e3d29fc75294026bb5e7b592a4ecd4c"""
+/kind,"""diagnosis"""
+/label,"""linux · snap-101"""
+/status,"""completed"""
+/source_kind,"""synthetic_fixture"""
+/created_at,"""2026-12-07T05:10:07.196+00:00"""
+/finished_at,"""2026-12-07T05:10:07.205+00:00"""
+/app_version,"""1.0.0"""
+/architecture,"""AMD64"""
+/runtime_os,"""Windows"""
+/config/engine,"""snapshot-1.0"""
+/config/input_sha256,"""4596255009da1da6469db671108d63bf8ac9d74adff927a9b5805d4ecc6b6f7f"""
+/config_sha256,"""ca32004a90229bbcb3c5edc61a98f3f5580ab07a04adb51b578ee7b2ef22b11e"""
+/payload/elapsed_seconds,0.0
+/payload/engine_version,"""snapshot-1.0"""
+/payload/evidence/E001/field,"""baseline_reviewed"""
+/payload/evidence/E001/kind,"""fact"""
+/payload/evidence/E001/pointer,"""/facts/0"""
+/payload/evidence/E001/source,"""review_record"""
+/payload/evidence/E001/value,true
+/payload/evidence/E002/field,"""apparmor_profile_enforcing"""
+/payload/evidence/E002/kind,"""fact"""
+/payload/evidence/E002/pointer,"""/facts/1"""
+/payload/evidence/E002/source,"""policy_export"""
+/payload/evidence/E002/value,true
+/payload/evidence/E003/field,"""journal_persistent"""
+/payload/evidence/E003/kind,"""fact"""
+/payload/evidence/E003/pointer,"""/facts/2"""
+/payload/evidence/E003/source,"""audit_export"""
+/payload/evidence/E003/value,true
+/payload/evidence/E004/field,"""auditd_active"""
+/payload/evidence/E004/kind,"""fact"""
+/payload/evidence/E004/pointer,"""/facts/3"""
+/payload/evidence/E004/source,"""service_export"""
+/payload/evidence/E004/value,false
+/payload/evidence/E005/field,"""export_other_write"""
+/payload/evidence/E005/kind,"""fact"""
+/payload/evidence/E005/pointer,"""/facts/4"""
+/payload/evidence/E005/source,"""access_export"""
+/payload/evidence/E005/value,false
+/payload/evidence/M001/field,"""os_family"""
+/payload/evidence/M001/kind,"""scope"""
+/payload/evidence/M001/pointer,"""/os_family"""
+/payload/evidence/M001/value,"""linux"""
+/payload/evidence/M002/field,"""os_version"""
+/payload/evidence/M002/kind,"""scope"""
+/payload/evidence/M002/pointer,"""/os_version"""
+/payload/evidence/M002/value,"""debian-12"""
+/payload/evidence/M003/field,"""facts_count"""
+/payload/evidence/M003/kind,"""inventory"""
+/payload/evidence/M003/pointer,"""/facts"""
+/payload/evidence/M003/value,5
+/payload/input_sha256,"""4596255009da1da6469db671108d63bf8ac9d74adff927a9b5805d4ecc6b6f7f"""
+/payload/results/0/applicable_os,"""both"""
+/payload/results/0/applicable_versions/0,"""debian-12"""
+/payload/results/0/applicable_versions/1,"""debian-13"""
+/payload/results/0/applicable_versions/2,"""ubuntu-24.04"""
+/payload/results/0/applicable_versions/3,"""11-23H2"""
+/payload/results/0/applicable_versions/4,"""11-24H2"""
+/payload/results/0/assumption,"""같은 기준을 검토했는지 자료 작성자가 표시합니다."""
+/payload/results/0/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/0/check_id,"""CFG-01"""
+/payload/results/0/condition,"""baseline_reviewed = true"""
+/payload/results/0/evidence_ids/0,"""E001"""
+/payload/results/0/expected_value,true
+/payload/results/0/reason,"""스냅샷의 값이 교육용 기준과 일치합니다."""
+/payload/results/0/required_field,"""baseline_reviewed"""
+/payload/results/0/status,"""pass"""
+/payload/results/0/title,"""설정 기준 검토 기록"""
+/payload/results/1/applicable_os,"""linux"""
+/payload/results/1/applicable_versions/0,"""debian-12"""
+/payload/results/1/applicable_versions/1,"""debian-13"""
+/payload/results/1/applicable_versions/2,"""ubuntu-24.04"""
+/payload/results/1/assumption,"""지정한 시험 프로필 하나에 적용합니다."""
+/payload/results/1/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/1/check_id,"""LNX-01"""
+/payload/results/1/condition,"""apparmor_profile_enforcing = true"""
+/payload/results/1/evidence_ids/0,"""E002"""
+/payload/results/1/expected_value,true
+/payload/results/1/reason,"""스냅샷의 값이 교육용 기준과 일치합니다."""
+/payload/results/1/required_field,"""apparmor_profile_enforcing"""
+/payload/results/1/status,"""pass"""
+/payload/results/1/title,"""AppArmor 프로필 강제 모드"""
+/payload/results/2/applicable_os,"""linux"""
+/payload/results/2/applicable_versions/0,"""debian-12"""
+/payload/results/2/applicable_versions/1,"""debian-13"""
+/payload/results/2/applicable_versions/2,"""ubuntu-24.04"""
+/payload/results/2/assumption,"""제공한 journald 저장 설정을 사용합니다."""
+/payload/results/2/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/2/check_id,"""LNX-02"""
+/payload/results/2/condition,"""journal_persistent = true"""
+/payload/results/2/evidence_ids/0,"""E003"""
+/payload/results/2/expected_value,true
+/payload/results/2/reason,"""스냅샷의 값이 교육용 기준과 일치합니다."""
+/payload/results/2/required_field,"""journal_persistent"""
+/payload/results/2/status,"""pass"""
+/payload/results/2/title,"""저널 영구 보관 설정"""
+/payload/results/3/applicable_os,"""linux"""
+/payload/results/3/applicable_versions/0,"""debian-12"""
+/payload/results/3/applicable_versions/1,"""debian-13"""
+/payload/results/3/applicable_versions/2,"""ubuntu-24.04"""
+/payload/results/3/assumption,"""수집 당시의 auditd 상태를 사용합니다."""
+/payload/results/3/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/3/check_id,"""LNX-03"""
+/payload/results/3/condition,"""auditd_active = true"""
+/payload/results/3/evidence_ids/0,"""E004"""
+/payload/results/3/expected_value,true
+/payload/results/3/reason,"""스냅샷의 값이 교육용 기준과 다릅니다."""
+/payload/results/3/required_field,"""auditd_active"""
+/payload/results/3/status,"""fail"""
+/payload/results/3/title,"""감사 서비스 상태"""
+/payload/results/4/applicable_os,"""linux"""
+/payload/results/4/applicable_versions/0,"""debian-12"""
+/payload/results/4/applicable_versions/1,"""debian-13"""
+/payload/results/4/applicable_versions/2,"""ubuntu-24.04"""
+/payload/results/4/assumption,"""표시된 모드 비트 한 항목만 비교합니다."""
+/payload/results/4/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/4/check_id,"""LNX-04"""
+/payload/results/4/condition,"""export_other_write = false"""
+/payload/results/4/evidence_ids/0,"""E005"""
+/payload/results/4/expected_value,false
+/payload/results/4/reason,"""스냅샷의 값이 교육용 기준과 일치합니다."""
+/payload/results/4/required_field,"""export_other_write"""
+/payload/results/4/status,"""pass"""
+/payload/results/4/title,"""공유 자원의 기타 사용자 쓰기"""
+/payload/results/5/applicable_os,"""windows"""
+/payload/results/5/applicable_versions/0,"""11-23H2"""
+/payload/results/5/applicable_versions/1,"""11-24H2"""
+/payload/results/5/assumption,"""도메인 프로필의 설정값을 사용합니다."""
+/payload/results/5/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/5/check_id,"""WIN-01"""
+/payload/results/5/condition,"""domain_firewall_enabled = true"""
+/payload/results/5/evidence_ids/0,"""M001"""
+/payload/results/5/expected_value,true
+/payload/results/5/reason,"""다른 OS에 적용하는 규칙입니다."""
+/payload/results/5/required_field,"""domain_firewall_enabled"""
+/payload/results/5/status,"""not_applicable"""
+/payload/results/5/title,"""도메인 프로필 방화벽"""
+/payload/results/6/applicable_os,"""windows"""
+/payload/results/6/applicable_versions/0,"""11-23H2"""
+/payload/results/6/applicable_versions/1,"""11-24H2"""
+/payload/results/6/assumption,"""자료에 기록된 로그온 실패 감사 값을 사용합니다."""
+/payload/results/6/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/6/check_id,"""WIN-02"""
+/payload/results/6/condition,"""audit_logon_failure = true"""
+/payload/results/6/evidence_ids/0,"""M001"""
+/payload/results/6/expected_value,true
+/payload/results/6/reason,"""다른 OS에 적용하는 규칙입니다."""
+/payload/results/6/required_field,"""audit_logon_failure"""
+/payload/results/6/status,"""not_applicable"""
+/payload/results/6/title,"""로그온 실패 감사"""
+/payload/results/7/applicable_os,"""windows"""
+/payload/results/7/applicable_versions/0,"""11-23H2"""
+/payload/results/7/applicable_versions/1,"""11-24H2"""
+/payload/results/7/assumption,"""수집 당시의 Windows Event Log 서비스 상태를 사용합니다."""
+/payload/results/7/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/7/check_id,"""WIN-03"""
+/payload/results/7/condition,"""eventlog_running = true"""
+/payload/results/7/evidence_ids/0,"""M001"""
+/payload/results/7/expected_value,true
+/payload/results/7/reason,"""다른 OS에 적용하는 규칙입니다."""
+/payload/results/7/required_field,"""eventlog_running"""
+/payload/results/7/status,"""not_applicable"""
+/payload/results/7/title,"""이벤트 로그 서비스 상태"""
+/payload/results/8/applicable_os,"""windows"""
+/payload/results/8/applicable_versions/0,"""11-23H2"""
+/payload/results/8/applicable_versions/1,"""11-24H2"""
+/payload/results/8/assumption,"""자료에 명시된 게스트 공유 쓰기 설정 한 항목만 비교합니다."""
+/payload/results/8/baseline_source,"""SYSTEX 교육용 설정 기준 1.0 · docs/snapshot.md"""
+/payload/results/8/check_id,"""WIN-04"""
+/payload/results/8/condition,"""share_guest_write = false"""
+/payload/results/8/evidence_ids/0,"""M001"""
+/payload/results/8/expected_value,false
+/payload/results/8/reason,"""다른 OS에 적용하는 규칙입니다."""
+/payload/results/8/required_field,"""share_guest_write"""
+/payload/results/8/status,"""not_applicable"""
+/payload/results/8/title,"""공유 자원의 게스트 쓰기"""
+/payload/snapshot/architecture,"""aarch64"""
+/payload/snapshot/asset_id,"""asset-100"""
+/payload/snapshot/created_at,"""2026-05-02T09:00:00+09:00"""
+/payload/snapshot/facts/0/field,"""baseline_reviewed"""
+/payload/snapshot/facts/0/source,"""review_record"""
+/payload/snapshot/facts/0/value,true
+/payload/snapshot/facts/1/field,"""apparmor_profile_enforcing"""
+/payload/snapshot/facts/1/source,"""policy_export"""
+/payload/snapshot/facts/1/value,true
+/payload/snapshot/facts/2/field,"""journal_persistent"""
+/payload/snapshot/facts/2/source,"""audit_export"""
+/payload/snapshot/facts/2/value,true
+/payload/snapshot/facts/3/field,"""auditd_active"""
+/payload/snapshot/facts/3/source,"""service_export"""
+/payload/snapshot/facts/3/value,false
+/payload/snapshot/facts/4/field,"""export_other_write"""
+/payload/snapshot/facts/4/source,"""access_export"""
+/payload/snapshot/facts/4/value,false
+/payload/snapshot/imported_at,"""2026-12-07T05:10:07.196068+00:00"""
+/payload/snapshot/os_family,"""linux"""
+/payload/snapshot/os_version,"""debian-12"""
+/payload/snapshot/schema_version,"""1"""
+/payload/snapshot/snapshot_id,"""snap-101"""
+/payload/snapshot/source_kind,"""synthetic_fixture"""
+/payload/summary/fail,1
+/payload/summary/not_applicable,4
+/payload/summary/not_run,0
+/payload/summary/pass,4
+/payload/summary/unknown,0
+/output_sha256,"""03dd50ba0ed8574f860a4134c9cfdbc47a952c8690ef6834195d258ce8ab1e4c"""
+/stop_requested,0

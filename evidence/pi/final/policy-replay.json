@@ -1,0 +1,62 @@
+{
+  "id": "f091b8c89b694ed1bfb652960dc705f4",
+  "kind": "replay",
+  "label": "재현 · policy · v1",
+  "status": "completed",
+  "source_kind": "educational_model",
+  "created_at": "2026-12-07T05:23:05.681+00:00",
+  "finished_at": "2026-12-07T05:23:05.800+00:00",
+  "app_version": "1.0.0",
+  "architecture": "aarch64",
+  "runtime_os": "Linux",
+  "config": {
+    "source_id": "78411756be384f479f7c5c2702b36e22",
+    "source_sha256": "154099b1576c3b693ff22ba81c6d6817540aa1608645f4f77d002eeb1df5f8c4"
+  },
+  "config_sha256": "c1f24bfb07fe096d3509ea868df0c8f5a77b31b9b22d82edae6a136bdd1cd459",
+  "payload": {
+    "app_rss_bytes_at_finish": 54706176,
+    "architecture": "aarch64",
+    "attempted": 1,
+    "engine_version": "systex-lab/1",
+    "reproduced": 1,
+    "results": [
+      {
+        "evidence_id": "L001",
+        "expected": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3
+        ],
+        "input_sha256": "e9a8be529012102cd8a88b9b7a2b9d5f62e9c8700d7c761e4756900edbf6a1e2",
+        "observed": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          5,
+          5
+        ],
+        "outcome": "result_mismatch",
+        "reproduced": true
+      }
+    ],
+    "runtime_os": "Linux",
+    "source_run_id": "78411756be384f479f7c5c2702b36e22",
+    "status": "completed",
+    "total_elapsed_seconds": 0.10368724199997814
+  },
+  "output_sha256": "fbf568b202b466bf7c8c0484d5548ed470c4ae118596dc7711752e275d123bac",
+  "stop_requested": 0
+}

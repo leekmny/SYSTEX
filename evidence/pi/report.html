@@ -1,0 +1,1280 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>SYSTEX · 교육용 시험 보고서</title><style>body{font:16px/1.65 system-ui,sans-serif;max-width:64rem;margin:auto;padding:2rem;color:#172a34}
+dt,th{font-weight:700}dd{margin:0 0 .5rem;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;border-bottom:1px solid #aab9bc;padding:.4rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5f4;padding:1rem}</style>
+<main><h1>SYSTEX · 교육용 시험 보고서</h1><dl><dt>실행 ID</dt><dd>60402fa86157452c8a402f8ce603a621</dd><dt>자료 출처</dt><dd>번들 교육용 모델</dd><dt>상태</dt><dd>completed</dd><dt>시작</dt><dd>2026-12-07T05:05:49.853+00:00</dd><dt>실행 환경</dt><dd>Linux / aarch64</dd><dt>출력 SHA-256</dt><dd>c07fd48fc5f11b0c53bd0be5fb3574d66cf76d665ba52c4969e78b9d5ea13999</dd></dl><p>설정 판정은 제공된 스냅샷 범위에 적용됩니다. 번들 시험은 프로젝트의 가상 데이터 모델을 측정합니다.</p><table><thead><tr><th>항목</th><th>판정 또는 값</th><th>근거 ID</th><th>설명</th></tr></thead>
+<tbody><tr><td>정규화한 표시 이름</td><td>fail</td><td>L001, L003</td><td></td></tr><tr><td>형식 오류 입력 거부</td><td>pass</td><td>L002</td><td></td></tr><tr><td>실행 사례</td><td>96</td><td></td><td></td></tr><tr><td>유효 입력</td><td>85</td><td></td><td></td></tr><tr><td>예상한 거부</td><td>11</td><td></td><td></td></tr><tr><td>계약 위반 발생</td><td>73</td><td></td><td></td></tr><tr><td>중복 분류 후 그룹</td><td>1</td><td></td><td></td></tr></tbody></table><h2>근거와 실행 기록</h2><pre>{
+  &quot;id&quot;: &quot;60402fa86157452c8a402f8ce603a621&quot;,
+  &quot;kind&quot;: &quot;lab&quot;,
+  &quot;label&quot;: &quot;parser · v1&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;source_kind&quot;: &quot;educational_model&quot;,
+  &quot;created_at&quot;: &quot;2026-12-07T05:05:49.853+00:00&quot;,
+  &quot;finished_at&quot;: &quot;2026-12-07T05:05:49.965+00:00&quot;,
+  &quot;app_version&quot;: &quot;1.0.0&quot;,
+  &quot;architecture&quot;: &quot;aarch64&quot;,
+  &quot;runtime_os&quot;: &quot;Linux&quot;,
+  &quot;config&quot;: {
+    &quot;cases&quot;: 96,
+    &quot;seconds&quot;: 15.0,
+    &quot;seed&quot;: 42,
+    &quot;target&quot;: &quot;parser&quot;,
+    &quot;version&quot;: &quot;v1&quot;
+  },
+  &quot;config_sha256&quot;: &quot;a97836211f001ab3223ea6e7a719600f23ff646e34ad530fea10baaaae8a52d7&quot;,
+  &quot;payload&quot;: {
+    &quot;app_rss_bytes_at_finish&quot;: 54362112,
+    &quot;architecture&quot;: &quot;aarch64&quot;,
+    &quot;branch_coverage&quot;: null,
+    &quot;budget&quot;: {
+      &quot;cases&quot;: 96,
+      &quot;max_input_bytes&quot;: 512,
+      &quot;max_relation_pairs&quot;: 9,
+      &quot;max_state_steps&quot;: 12,
+      &quot;seconds&quot;: 15.0,
+      &quot;seed&quot;: 42
+    },
+    &quot;config_sha256&quot;: &quot;38218e11ff52860e5f2682bd76bae08eae50f86ed93bc118cb65ff4c38f37f12&quot;,
+    &quot;elapsed_seconds&quot;: 0.10274098900026729,
+    &quot;engine_version&quot;: &quot;systex-lab/1&quot;,
+    &quot;evidence&quot;: {
+      &quot;L001&quot;: {
+        &quot;case&quot;: 1,
+        &quot;check_id&quot;: &quot;label_set&quot;,
+        &quot;expected&quot;: [
+          &quot;audit&quot;,
+          &quot;log&quot;,
+          &quot;trace&quot;
+        ],
+        &quot;input_sha256&quot;: &quot;dbe7c6dcad39dbd8ac24954ed7533e53cd474db8196392e2136f122da6e91c4e&quot;,
+        &quot;method&quot;: &quot;generation&quot;,
+        &quot;observed&quot;: [
+          &quot;audit&quot;,
+          &quot;audit&quot;,
+          &quot;log&quot;,
+          &quot;trace&quot;,
+          &quot;trace&quot;
+        ],
+        &quot;original_input&quot;: {
+          &quot;labels&quot;: [
+            &quot;audit&quot;,
+            &quot;TRACE&quot;,
+            &quot;audit&quot;,
+            &quot; audit&quot;,
+            &quot; audit&quot;,
+            &quot; trace&quot;,
+            &quot; audit&quot;,
+            &quot;log&quot;,
+            &quot;audit&quot;,
+            &quot;audit&quot;
+          ]
+        }
+      },
+      &quot;L002&quot;: {
+        &quot;case&quot;: 3,
+        &quot;check_id&quot;: &quot;input_rejection&quot;,
+        &quot;expected&quot;: &quot;rejected&quot;,
+        &quot;input_sha256&quot;: &quot;ca0ac56d6ae4097e20a3a533e5c158eef30448c1531a5018cd486f7a45b79b71&quot;,
+        &quot;method&quot;: &quot;mutation&quot;,
+        &quot;observed&quot;: &quot;rejected&quot;,
+        &quot;original_input&quot;: {
+          &quot;labels&quot;: [
+            &quot;trace&quot;,
+            &quot;trace&quot;,
+            &quot; trace&quot;,
+            &quot; trace&quot;,
+            &quot;log&quot;,
+            &quot;LOG&quot;,
+            &quot; log&quot;,
+            &quot;log&quot;,
+            &quot; audit&quot;,
+            &quot;unlisted&quot;
+          ]
+        }
+      },
+      &quot;L003&quot;: {
+        &quot;case&quot;: 19,
+        &quot;check_id&quot;: &quot;label_set&quot;,
+        &quot;expected&quot;: [
+          &quot;trace&quot;
+        ],
+        &quot;input_sha256&quot;: &quot;3375e5bd1aa40ac4dbd4f60107230b5fdb8eefca84e01ee63f668e82a10f12f9&quot;,
+        &quot;method&quot;: &quot;generation&quot;,
+        &quot;observed&quot;: [
+          &quot;trace&quot;
+        ],
+        &quot;original_input&quot;: {
+          &quot;labels&quot;: [
+            &quot;TRACE&quot;
+          ]
+        }
+      }
+    },
+    &quot;executed&quot;: 96,
+    &quot;expected_rejections&quot;: 11,
+    &quot;findings&quot;: [
+      {
+        &quot;actual&quot;: [
+          &quot;audit&quot;,
+          &quot;audit&quot;,
+          &quot;log&quot;,
+          &quot;trace&quot;,
+          &quot;trace&quot;
+        ],
+        &quot;check_id&quot;: &quot;label_set&quot;,
+        &quot;dedup_key&quot;: [
+          &quot;parser&quot;,
+          &quot;v1&quot;,
+          &quot;label_set&quot;,
+          &quot;result_mismatch&quot;
+        ],
+        &quot;error_type&quot;: &quot;result_mismatch&quot;,
+        &quot;evidence_id&quot;: &quot;L001&quot;,
+        &quot;expected&quot;: [
+          &quot;audit&quot;,
+          &quot;log&quot;,
+          &quot;trace&quot;
+        ],
+        &quot;first_case&quot;: 1,
+        &quot;input_sha256&quot;: &quot;dbe7c6dcad39dbd8ac24954ed7533e53cd474db8196392e2136f122da6e91c4e&quot;,
+        &quot;minimization&quot;: {
+          &quot;attempts&quot;: 12,
+          &quot;input_sha256&quot;: &quot;38d7aa2227e9094c83de72779610099962a5904c66b6b3c0507ad81711c39217&quot;,
+          &quot;minimal_input&quot;: {
+            &quot;labels&quot;: [
+              &quot; audit&quot;,
+              &quot;audit&quot;
+            ]
+          },
+          &quot;status&quot;: &quot;one_minimal_by_row_deletion&quot;
+        },
+        &quot;occurrences&quot;: 73,
+        &quot;original_input&quot;: {
+          &quot;labels&quot;: [
+            &quot;audit&quot;,
+            &quot;TRACE&quot;,
+            &quot;audit&quot;,
+            &quot; audit&quot;,
+            &quot; audit&quot;,
+            &quot; trace&quot;,
+            &quot; audit&quot;,
+            &quot;log&quot;,
+            &quot;audit&quot;,
+            &quot;audit&quot;
+          ]
+        },
+        &quot;other_cases&quot;: [
+          {
+            &quot;case&quot;: 2,
+            &quot;input_sha256&quot;: &quot;5599897f0c5d79a50307716b88e70e55d1f9cf078b0b2b8ea05cd8795e1bb7ab&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;trace&quot;,
+                &quot;trace&quot;,
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot;log&quot;,
+                &quot; log&quot;,
+                &quot;log&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 4,
+            &quot;input_sha256&quot;: &quot;5a9263b237218f27db2806bf5b7163e44f671de1b5f1f724520e198bf724d7c3&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;audit&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;,
+                &quot;AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 5,
+            &quot;input_sha256&quot;: &quot;27d032f5dd053502e69e8841e6ca2bf8b5741e75998a42161bcc660f4685a2e5&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;TRACE&quot;,
+                &quot; audit&quot;,
+                &quot; log&quot;,
+                &quot;AUDIT&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 6,
+            &quot;input_sha256&quot;: &quot;d2bbb9e56d2ae173f3ab48e029e97b3425cbbe7df81314525bba618e2ccecc97&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;TRACE&quot;,
+                &quot; audit&quot;,
+                &quot; log&quot;,
+                &quot;AUDIT&quot;,
+                &quot; audit&quot;,
+                &quot; LOG&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 7,
+            &quot;input_sha256&quot;: &quot;d3f8660d571b51facb35a6b449c82764cd8ddbd58c89ab5cf4189bf2cb76e5bd&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; log&quot;,
+                &quot; audit&quot;,
+                &quot;audit&quot;,
+                &quot;trace&quot;,
+                &quot;log&quot;,
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot; log&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 8,
+            &quot;input_sha256&quot;: &quot;b2eaa08465a6179c7f692115bb08f1caed865460c143fa8fca6844b6b9a89a6b&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot;TRACE&quot;,
+                &quot; trace&quot;,
+                &quot;trace&quot;,
+                &quot; trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 9,
+            &quot;input_sha256&quot;: &quot;2b7e5df2b6d6a47bfed9c8ca6a2c2cce72982dcdb21cb47c7e56f17e3763d7a9&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot;TRACE&quot;,
+                &quot; trace&quot;,
+                &quot;trace&quot;,
+                &quot;trace&quot;,
+                &quot; trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 10,
+            &quot;input_sha256&quot;: &quot;ed7fa50b8307bc4efdd18845332b473f699189b864a15e02afc1d96a857e41bb&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot; log&quot;,
+                &quot; trace&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;,
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot;log&quot;,
+                &quot; audit&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 11,
+            &quot;input_sha256&quot;: &quot;00857865af8a914f37767161c8ccb6bdb373537b4916b456f352a9c6422afde6&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;TRACE&quot;,
+                &quot; log&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 13,
+            &quot;input_sha256&quot;: &quot;e939d1100ee90ed196d3fe39eee12f915cfa660568a53da4a2dc18cc521d1600&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; trace&quot;,
+                &quot;TRACE&quot;,
+                &quot; trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 14,
+            &quot;input_sha256&quot;: &quot;d4ba9de490e913c8c357a008b6ed9a2cb67c93226807a5e538448d9b2f674197&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;TRACE&quot;,
+                &quot;log&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;,
+                &quot;audit&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 15,
+            &quot;input_sha256&quot;: &quot;a0bc205d290a0448f6b78bf39d16653aa18aa8b91ce983f45351eb57b33b288c&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;TRACE&quot;,
+                &quot;log&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;,
+                &quot;audit&quot;,
+                &quot; audit&quot;,
+                &quot;LOG&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 16,
+            &quot;input_sha256&quot;: &quot;f4fc540e04f6e85efbd7dc3dc4dbaa046948074eb94c69da17f61be8d2a32e8c&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; log&quot;,
+                &quot;AUDIT&quot;,
+                &quot; log&quot;,
+                &quot; log&quot;,
+                &quot; log&quot;,
+                &quot; audit&quot;,
+                &quot;trace&quot;,
+                &quot; trace&quot;,
+                &quot; log&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 17,
+            &quot;input_sha256&quot;: &quot;0a0652ce2837c24e9e91cd39326fefd5fc055d286410f939958cedd51b4f7ad3&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot; trace&quot;,
+                &quot; log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 18,
+            &quot;input_sha256&quot;: &quot;b37b7e2b55b39e14df9e3afe30d5dd0d37d8c73a6fed0fcfd947b6221539bb57&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot; trace&quot;,
+                &quot; log&quot;,
+                &quot;LOG&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 20,
+            &quot;input_sha256&quot;: &quot;bb9a38c256c9c284f6f796d810e3810f0880d3d112264e70c821cd695ed53645&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; trace&quot;,
+                &quot;audit&quot;,
+                &quot;log&quot;,
+                &quot; trace&quot;,
+                &quot; audit&quot;,
+                &quot;LOG&quot;,
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot;audit&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 22,
+            &quot;input_sha256&quot;: &quot;7b40153e3cba7de328c8129a7e82ae6d2f9bc29eb1889e9ee2457b66efa9eb8f&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot;trace&quot;,
+                &quot; audit&quot;,
+                &quot; log&quot;,
+                &quot;AUDIT&quot;,
+                &quot; trace&quot;,
+                &quot;log&quot;,
+                &quot; trace&quot;,
+                &quot;trace&quot;,
+                &quot;TRACE&quot;,
+                &quot; log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 23,
+            &quot;input_sha256&quot;: &quot;3e068a72fd8ddbd84cda0e7acff23482ca732931039a318360c7e89d5996ad0c&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;LOG&quot;,
+                &quot;TRACE&quot;,
+                &quot;audit&quot;,
+                &quot;audit&quot;,
+                &quot;log&quot;,
+                &quot; trace&quot;,
+                &quot; audit&quot;,
+                &quot;audit&quot;,
+                &quot; audit&quot;,
+                &quot;trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 24,
+            &quot;input_sha256&quot;: &quot;02e16d2ced980ff89d799d2e7b92ad034ce521e7b6be6c3797638859d475053b&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;LOG&quot;,
+                &quot;AUDIT&quot;,
+                &quot;TRACE&quot;,
+                &quot;audit&quot;,
+                &quot;audit&quot;,
+                &quot;log&quot;,
+                &quot; trace&quot;,
+                &quot; audit&quot;,
+                &quot;audit&quot;,
+                &quot; audit&quot;,
+                &quot;trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 26,
+            &quot;input_sha256&quot;: &quot;34deee8e2ef345b032e67559b4ac04489fbecc1762bb13afe1b8baac1e5fb5cf&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot;AUDIT&quot;,
+                &quot;TRACE&quot;,
+                &quot; audit&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 27,
+            &quot;input_sha256&quot;: &quot;f153f831b656b58ab13211a4fbf27c93f9f50fe7e0233cafac4130d865da666a&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot;AUDIT&quot;,
+                &quot;TRACE&quot;,
+                &quot; audit&quot;,
+                &quot; AUDIT&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 28,
+            &quot;input_sha256&quot;: &quot;ac1ea8d16e8b5683bd62ae1e1ee8d645c9ae181d68cfe2ed0bf34777846f9e17&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot;log&quot;,
+                &quot;audit&quot;,
+                &quot;TRACE&quot;,
+                &quot;LOG&quot;,
+                &quot;LOG&quot;,
+                &quot;trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 29,
+            &quot;input_sha256&quot;: &quot;3a64a864009e74799c0c6bf38feb76e913e4116690c73e6397309d4c3e39ab2b&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; trace&quot;,
+                &quot;audit&quot;,
+                &quot; log&quot;,
+                &quot;log&quot;,
+                &quot;audit&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot;LOG&quot;,
+                &quot;audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 32,
+            &quot;input_sha256&quot;: &quot;c66d03d7b6755d3a46e22ccca02ba6beb991950046b68548380d7b4c1afb5898&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;audit&quot;,
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;,
+                &quot;AUDIT&quot;,
+                &quot;LOG&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 33,
+            &quot;input_sha256&quot;: &quot;65a8f2632de2405bfb35c690bba5c1280975d618c7dfc1a8b9f08550700dee32&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;audit&quot;,
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;,
+                &quot;LOG&quot;,
+                &quot;AUDIT&quot;,
+                &quot;LOG&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 34,
+            &quot;input_sha256&quot;: &quot;70a4757f6e376c72c2d60dc2f6e263a9f58964c27cabcbc877b03c6bfa300659&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;,
+                &quot;audit&quot;,
+                &quot; trace&quot;,
+                &quot;trace&quot;,
+                &quot;TRACE&quot;,
+                &quot;audit&quot;,
+                &quot;TRACE&quot;,
+                &quot; trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 35,
+            &quot;input_sha256&quot;: &quot;38d7aa2227e9094c83de72779610099962a5904c66b6b3c0507ad81711c39217&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot;audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 36,
+            &quot;input_sha256&quot;: &quot;608f63944ad0b22a1e8cf88836e7e5c48034172a7ca4dc50a49d2fff8cc86568&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot;audit&quot;,
+                &quot; AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 38,
+            &quot;input_sha256&quot;: &quot;34207e7299d580abc51c9e4e462efb32d3883a9bff537c5f3b8def0d114c4abc&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot; audit&quot;,
+                &quot;trace&quot;,
+                &quot;trace&quot;,
+                &quot; log&quot;,
+                &quot; trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 40,
+            &quot;input_sha256&quot;: &quot;91b72401138f57f4e51f0cce4b139477926ff8fb1e3345baf2d29124fe5c322a&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot;TRACE&quot;,
+                &quot;AUDIT&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 41,
+            &quot;input_sha256&quot;: &quot;b75e11a1cc021e79c90142a8f19cd4550c50b955f128be6971180ae5da652573&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;TRACE&quot;,
+                &quot;LOG&quot;,
+                &quot;audit&quot;,
+                &quot; log&quot;,
+                &quot;trace&quot;,
+                &quot; audit&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 42,
+            &quot;input_sha256&quot;: &quot;ff207903b1e2e8fdc06df79642d97c4d8a2b14f3e158fc75930a6082351347ca&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;TRACE&quot;,
+                &quot;LOG&quot;,
+                &quot;TRACE&quot;,
+                &quot;audit&quot;,
+                &quot; log&quot;,
+                &quot;trace&quot;,
+                &quot; audit&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 43,
+            &quot;input_sha256&quot;: &quot;236d59eb3dd747506c80932c0c28ff50b55166066b2828839c4459b25360c895&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; trace&quot;,
+                &quot; log&quot;,
+                &quot; trace&quot;,
+                &quot; audit&quot;,
+                &quot;TRACE&quot;,
+                &quot;trace&quot;,
+                &quot;AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 45,
+            &quot;input_sha256&quot;: &quot;c151911463ebc98d2bd595c7fa7fbebbc730685367075cd5c807ceb2c9fd45a9&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot; AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 46,
+            &quot;input_sha256&quot;: &quot;6aa4686a95846c8c2071c6b5557c9a1fe254a3a5395762cb158d510793272dc5&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;trace&quot;,
+                &quot;TRACE&quot;,
+                &quot; audit&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 47,
+            &quot;input_sha256&quot;: &quot;b3953d4074399fb10a0fb412b9f08577c6e23a90cc0ea22653e81560d1610125&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;LOG&quot;,
+                &quot;audit&quot;,
+                &quot;TRACE&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 51,
+            &quot;input_sha256&quot;: &quot;2a3ed38c74e5ff592654c023528f9946da51713673f7dbb49f097f226a8c0bd8&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; AUDIT&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 52,
+            &quot;input_sha256&quot;: &quot;bb3a9979f8eaa97142b14c9540e1654dab1658342d711dfa4bdaaf9c7faa18a8&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; trace&quot;,
+                &quot;AUDIT&quot;,
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot;AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 54,
+            &quot;input_sha256&quot;: &quot;30197baf951ff348c7cf83fa9b94f0547dddf86f685e06d106c05666ca55da33&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;trace&quot;,
+                &quot;TRACE&quot;,
+                &quot;trace&quot;,
+                &quot; log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 55,
+            &quot;input_sha256&quot;: &quot;f21d2a8e66b305f8def808c68f35bf8bbba9b4080c20561f954785107462237a&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;audit&quot;,
+                &quot;log&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 56,
+            &quot;input_sha256&quot;: &quot;43c6458095f926288ec4b47abd3b3125d90b5cba9336980d4f686f0f7b70cf46&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; log&quot;,
+                &quot;trace&quot;,
+                &quot;log&quot;,
+                &quot;trace&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 58,
+            &quot;input_sha256&quot;: &quot;f47c994f7811f0444112fa683333ee4a30717becb389595705cfe3ff1e8bffc8&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;LOG&quot;,
+                &quot;log&quot;,
+                &quot;audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 59,
+            &quot;input_sha256&quot;: &quot;d7b15de4df9ee08fdd33846cb998c073c10fabb56419efa94929c85586d9ec3e&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot;LOG&quot;,
+                &quot;AUDIT&quot;,
+                &quot; log&quot;,
+                &quot;TRACE&quot;,
+                &quot; trace&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 60,
+            &quot;input_sha256&quot;: &quot;26234f32e6546817b1c186b770e41313969fc1dfe9a24bb7efd520f40e30bf22&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot;LOG&quot;,
+                &quot;AUDIT&quot;,
+                &quot; log&quot;,
+                &quot;TRACE&quot;,
+                &quot; trace&quot;,
+                &quot;log&quot;,
+                &quot;AUDIT&quot;,
+                &quot; audit&quot;,
+                &quot;log&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 61,
+            &quot;input_sha256&quot;: &quot;0ddf2b723ba8770d442e3011a10e08540602fe3d419fe6a897d4c1a72015fb50&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; log&quot;,
+                &quot;LOG&quot;,
+                &quot; trace&quot;,
+                &quot;AUDIT&quot;,
+                &quot;trace&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 62,
+            &quot;input_sha256&quot;: &quot;e97a1cc1202a77ecea67e5909b65529270e535169e9389fd19238a87ed0d07cf&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot;trace&quot;,
+                &quot;LOG&quot;,
+                &quot; audit&quot;,
+                &quot; log&quot;,
+                &quot; log&quot;,
+                &quot; audit&quot;,
+                &quot; log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 63,
+            &quot;input_sha256&quot;: &quot;57b6c351feec36a436bdecf8cc7df4d96d12ca3ebcf62c6016bfea6d2942cfdb&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot;trace&quot;,
+                &quot;LOG&quot;,
+                &quot; audit&quot;,
+                &quot; log&quot;,
+                &quot; log&quot;,
+                &quot; audit&quot;,
+                &quot;TRACE&quot;,
+                &quot; log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 64,
+            &quot;input_sha256&quot;: &quot;56eb4c9b974088de2b14b5fc9c03737ec7fd1ab070e55b6c90c0366d27712d7b&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;LOG&quot;,
+                &quot;TRACE&quot;,
+                &quot;trace&quot;,
+                &quot;AUDIT&quot;,
+                &quot;TRACE&quot;,
+                &quot; trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 67,
+            &quot;input_sha256&quot;: &quot;7b991954f179177ddf0e94bcaa1956bfc5550c95960c4eb62cac8e2f0a5fbb82&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot; trace&quot;,
+                &quot;TRACE&quot;,
+                &quot;LOG&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 68,
+            &quot;input_sha256&quot;: &quot;c728e32488c5ad9a2793fe0a00e0c459096295559ee1d9c9a0e5a779caaf3b4e&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;trace&quot;,
+                &quot;TRACE&quot;,
+                &quot;trace&quot;,
+                &quot;trace&quot;,
+                &quot; log&quot;,
+                &quot; trace&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 69,
+            &quot;input_sha256&quot;: &quot;28d26c00cdfc2d36dd4e99bc586840cc90b999f48978ba537e091371807fd2fc&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;trace&quot;,
+                &quot;TRACE&quot;,
+                &quot;trace&quot;,
+                &quot;TRACE&quot;,
+                &quot;trace&quot;,
+                &quot; log&quot;,
+                &quot; trace&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 70,
+            &quot;input_sha256&quot;: &quot;ea90349f75de05730f8fed82c68bc6e2e4433eeac3cf6ef6d249a6989ff105c2&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot;audit&quot;,
+                &quot;audit&quot;,
+                &quot;AUDIT&quot;,
+                &quot;trace&quot;,
+                &quot;LOG&quot;,
+                &quot; trace&quot;,
+                &quot; audit&quot;,
+                &quot;TRACE&quot;,
+                &quot;LOG&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 71,
+            &quot;input_sha256&quot;: &quot;eaaf350fad22c4e1098e5c0c66e7024d7df3068c287338548425930f8d952f55&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot;trace&quot;,
+                &quot;AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 72,
+            &quot;input_sha256&quot;: &quot;de83f3687714a3f62d126bab9131e03347b58a3064636ca99c567162a7b9888c&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot; AUDIT&quot;,
+                &quot;trace&quot;,
+                &quot;AUDIT&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 73,
+            &quot;input_sha256&quot;: &quot;8c2e2cb1fb4c8b239b24e862f20f56a47faa3854652814263bf79c9d1f38cceb&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; trace&quot;,
+                &quot;log&quot;,
+                &quot;trace&quot;,
+                &quot;AUDIT&quot;,
+                &quot;AUDIT&quot;,
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot;LOG&quot;,
+                &quot; trace&quot;,
+                &quot;TRACE&quot;,
+                &quot;TRACE&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 74,
+            &quot;input_sha256&quot;: &quot;22d753c894c7d4b28a0b05516f45b3bbcbcc2607030d9627479aba7226a9989d&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;LOG&quot;,
+                &quot; audit&quot;,
+                &quot; log&quot;,
+                &quot; log&quot;,
+                &quot;AUDIT&quot;,
+                &quot;log&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 76,
+            &quot;input_sha256&quot;: &quot;e4d05437b7d7d50d5390110da9e288de33713f7716b269841c4047b94c4fb017&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; log&quot;,
+                &quot;audit&quot;,
+                &quot;audit&quot;,
+                &quot; log&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 78,
+            &quot;input_sha256&quot;: &quot;b106b5a29f36c856afc50f3c2857aeaf2d04bcfb2b069b6e31127cf9dd7a8e67&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot;AUDIT&quot;,
+                &quot;LOG&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 80,
+            &quot;input_sha256&quot;: &quot;bc7849953d841e70ddcf56baf7d6684f1c8bd097b57dd800ad819c785527cac7&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot;LOG&quot;,
+                &quot;LOG&quot;,
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot;trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 81,
+            &quot;input_sha256&quot;: &quot;eb965a7d4c32afd955b567a60124f2336c6dc7948d8cdaa67dd63c1f5eb9a0b5&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;log&quot;,
+                &quot; TRACE&quot;,
+                &quot;LOG&quot;,
+                &quot;LOG&quot;,
+                &quot; trace&quot;,
+                &quot; trace&quot;,
+                &quot;trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 82,
+            &quot;input_sha256&quot;: &quot;656c021d8059a9057d980469208139a1e117debf278350006c50502ec9a3eb45&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;LOG&quot;,
+                &quot;AUDIT&quot;,
+                &quot; log&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 83,
+            &quot;input_sha256&quot;: &quot;2f7b907ea18c90d1a42a532391c2e98501aee28b96b0a727df7f2422d8416b63&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot; audit&quot;,
+                &quot;trace&quot;,
+                &quot; log&quot;,
+                &quot; trace&quot;,
+                &quot;audit&quot;,
+                &quot;TRACE&quot;,
+                &quot;AUDIT&quot;,
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot;log&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 85,
+            &quot;input_sha256&quot;: &quot;c7dbbab6bd96e54701134c4d5cd95ce8675df39ad7652e99bc208fb526cb21b3&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;LOG&quot;,
+                &quot;LOG&quot;,
+                &quot;AUDIT&quot;,
+                &quot; audit&quot;,
+                &quot;trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 86,
+            &quot;input_sha256&quot;: &quot;907c38cd00b42cf9c7989d01b507889f67bfe069b396f8a9b8af553b96060782&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot; audit&quot;,
+                &quot;audit&quot;,
+                &quot;audit&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 87,
+            &quot;input_sha256&quot;: &quot;10fd9c7a85d0328a08639e3191f135ffe0f57b18f8c34c180640e34cca4d041c&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; audit&quot;,
+                &quot; AUDIT&quot;,
+                &quot; audit&quot;,
+                &quot;audit&quot;,
+                &quot;audit&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 89,
+            &quot;input_sha256&quot;: &quot;0960f17b7cc7d77e1f7399bc7a5491e6275521f62fe2e16326bdd9d64b4e98c8&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; log&quot;,
+                &quot;LOG&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 90,
+            &quot;input_sha256&quot;: &quot;72df9992e890992e13049300dc0ab947beeca00578cd9d9ade56214e887a0617&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot; AUDIT&quot;,
+                &quot; log&quot;,
+                &quot;LOG&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 91,
+            &quot;input_sha256&quot;: &quot;af4f0d6d606a63cba92acbc9d3135e88fcd6f46c5ef6d51586cfea5b3d8245d1&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot; audit&quot;,
+                &quot;AUDIT&quot;,
+                &quot; trace&quot;,
+                &quot;LOG&quot;,
+                &quot;trace&quot;,
+                &quot; audit&quot;,
+                &quot; trace&quot;,
+                &quot;audit&quot;,
+                &quot;TRACE&quot;,
+                &quot; trace&quot;,
+                &quot; audit&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 92,
+            &quot;input_sha256&quot;: &quot;a4d1efa7b7c97adf5ebf57e2d6b471e37756b35231d9515b7b5361dba770fe1b&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot;TRACE&quot;,
+                &quot;TRACE&quot;,
+                &quot; audit&quot;,
+                &quot;TRACE&quot;,
+                &quot;AUDIT&quot;,
+                &quot;log&quot;,
+                &quot;LOG&quot;,
+                &quot;TRACE&quot;,
+                &quot;trace&quot;,
+                &quot;log&quot;,
+                &quot; trace&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 94,
+            &quot;input_sha256&quot;: &quot;3da9158d1ee68070caf505c736fa0ed63afc342c1fb56b922d3a909b02948e57&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;TRACE&quot;,
+                &quot;LOG&quot;,
+                &quot; trace&quot;,
+                &quot;LOG&quot;,
+                &quot;audit&quot;,
+                &quot;LOG&quot;,
+                &quot;AUDIT&quot;,
+                &quot; trace&quot;,
+                &quot;TRACE&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 95,
+            &quot;input_sha256&quot;: &quot;08eeae052438f862d068fe460afef0e4dfede77e9a3d63c371494de45c97d22f&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot;LOG&quot;,
+                &quot;LOG&quot;
+              ]
+            }
+          },
+          {
+            &quot;case&quot;: 96,
+            &quot;input_sha256&quot;: &quot;1e9c41b878238cf8cfe2def6b6616aaaaf632a20be484d98530d02a652c0d8c4&quot;,
+            &quot;original_input&quot;: {
+              &quot;labels&quot;: [
+                &quot;AUDIT&quot;,
+                &quot;log&quot;,
+                &quot;log&quot;,
+                &quot;LOG&quot;,
+                &quot;LOG&quot;,
+                &quot;log&quot;
+              ]
+            }
+          }
+        ],
+        &quot;reproduction&quot;: {
+          &quot;attempted&quot;: 2,
+          &quot;reproduced&quot;: 2
+        }
+      }
+    ],
+    &quot;input_corpus_sha256&quot;: &quot;02d9cd70a23cc80d658ed9665b2366fcfd98d7bb6c44055f71c5b4e53b73878e&quot;,
+    &quot;methods&quot;: {
+      &quot;generation&quot;: 64,
+      &quot;mutation&quot;: 32,
+      &quot;state_generation&quot;: 0
+    },
+    &quot;observations_sha256&quot;: &quot;eacab15a0d63c0826e730334312c4b8d3d7047299cd79de68fee837ca84163db&quot;,
+    &quot;peak_rss_bytes&quot;: 53100544,
+    &quot;profile&quot;: &quot;bundled_educational&quot;,
+    &quot;python&quot;: &quot;3.13.5&quot;,
+    &quot;results&quot;: [
+      {
+        &quot;check_id&quot;: &quot;label_set&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;L001&quot;,
+          &quot;L003&quot;
+        ],
+        &quot;label&quot;: &quot;정규화한 표시 이름&quot;,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;tested&quot;: 85
+      },
+      {
+        &quot;check_id&quot;: &quot;input_rejection&quot;,
+        &quot;evidence_ids&quot;: [
+          &quot;L002&quot;
+        ],
+        &quot;label&quot;: &quot;형식 오류 입력 거부&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;tested&quot;: 11
+      }
+    ],
+    &quot;run_id&quot;: &quot;c4d2093ec82648e2bfbe9f551ffb69fb&quot;,
+    &quot;runtime_os&quot;: &quot;Linux&quot;,
+    &quot;seed&quot;: 42,
+    &quot;source_kind&quot;: &quot;educational_model&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;target_id&quot;: &quot;parser&quot;,
+    &quot;target_version&quot;: &quot;v1&quot;,
+    &quot;total_elapsed_seconds&quot;: 0.10311665799963521,
+    &quot;unique_findings&quot;: 1,
+    &quot;valid&quot;: 85,
+    &quot;valid_ratio&quot;: 0.8854166666666666,
+    &quot;violations&quot;: 73
+  },
+  &quot;output_sha256&quot;: &quot;c07fd48fc5f11b0c53bd0be5fb3574d66cf76d665ba52c4969e78b9d5ea13999&quot;,
+  &quot;stop_requested&quot;: 0
+}</pre></main></html>

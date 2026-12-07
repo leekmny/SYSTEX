@@ -1,0 +1,481 @@
+{
+  "id": "5ce5eaac2d1040e5994305b2c16eaf56",
+  "kind": "model",
+  "label": "Gemma 4 E2B · windows · snap-214",
+  "status": "completed",
+  "source_kind": "synthetic_fixture",
+  "created_at": "2026-12-07T05:38:54.634+00:00",
+  "finished_at": "2026-12-07T05:40:33.601+00:00",
+  "app_version": "1.0.0",
+  "architecture": "aarch64",
+  "runtime_os": "Linux",
+  "config": {
+    "model": "e2b",
+    "source_id": "b68c0902d896414a81c461b7b2591751",
+    "source_sha256": "6bb0c4a620d02e9e21a557f42a5dc307272d6d314b71b58d0637bde7cb7ff185",
+    "source_snapshot_id": "snap-214"
+  },
+  "config_sha256": "dd7a149060fbcce342b58ec3afdbaa7dc6896e81f466096c2808d82893bd8fc4",
+  "payload": {
+    "annotations": [
+      {
+        "answer": {
+          "check_id": "CFG-01",
+          "evidence_ids": [
+            "E003"
+          ],
+          "explanation": "관측 기록은 기준을 통과했음을 나타냅니다.",
+          "uncertainty": "observed"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "f9e2e84d6bbe1a567142f5942bf542e2ae0a9b48df3cbcca10d9835323373276",
+            "seconds": 10.699742386000253,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 9036.776,
+              "predicted_n": 61,
+              "prompt_ms": 1659.482,
+              "prompt_n": 137
+            }
+          }
+        ],
+        "check_id": "CFG-01",
+        "errors": [],
+        "input_tokens": 137,
+        "output_tokens": 61,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      },
+      {
+        "answer": {
+          "check_id": "LNX-01",
+          "evidence_ids": [
+            "M001"
+          ],
+          "explanation": "적용 범위에 해당하지 않아 관측되지 않았습니다.",
+          "uncertainty": "outside_scope"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "9aa25c113c21e04612d256a24b61e9a339342effc9d14aae8eb86181c4990712",
+            "seconds": 10.747431167999821,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 9182.107,
+              "predicted_n": 62,
+              "prompt_ms": 1561.777,
+              "prompt_n": 143
+            }
+          }
+        ],
+        "check_id": "LNX-01",
+        "errors": [],
+        "input_tokens": 144,
+        "output_tokens": 62,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      },
+      {
+        "answer": {
+          "check_id": "LNX-02",
+          "evidence_ids": [
+            "M001"
+          ],
+          "explanation": "범위 적용 불가",
+          "uncertainty": "outside_scope"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "572ad9061bc57389543f495df4fb5eef91fd65ba0770744dc892e4f7047a316d",
+            "seconds": 9.614301740999508,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 8089.927,
+              "predicted_n": 54,
+              "prompt_ms": 1520.754,
+              "prompt_n": 139
+            }
+          }
+        ],
+        "check_id": "LNX-02",
+        "errors": [],
+        "input_tokens": 140,
+        "output_tokens": 54,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      },
+      {
+        "answer": {
+          "check_id": "LNX-03",
+          "evidence_ids": [
+            "M001"
+          ],
+          "explanation": "관측되지 않음",
+          "uncertainty": "insufficient"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "c278c3585e1c2ac09a6790201ea00472537b70ad8d4cb077851fe8e4e5203ae4",
+            "seconds": 9.659081457999491,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 8123.389,
+              "predicted_n": 54,
+              "prompt_ms": 1531.944,
+              "prompt_n": 140
+            }
+          }
+        ],
+        "check_id": "LNX-03",
+        "errors": [],
+        "input_tokens": 141,
+        "output_tokens": 54,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": false
+        }
+      },
+      {
+        "answer": {
+          "check_id": "LNX-04",
+          "evidence_ids": [
+            "M001"
+          ],
+          "explanation": "범위 적용 불가",
+          "uncertainty": "outside_scope"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "5bba69475d04228669433a612da118f72c7902e0332e1d84e496dd484b299b36",
+            "seconds": 9.5607785029988,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 8019.884,
+              "predicted_n": 54,
+              "prompt_ms": 1537.315,
+              "prompt_n": 141
+            }
+          }
+        ],
+        "check_id": "LNX-04",
+        "errors": [],
+        "input_tokens": 142,
+        "output_tokens": 54,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      },
+      {
+        "answer": {
+          "check_id": "WIN-01",
+          "evidence_ids": [
+            "E001"
+          ],
+          "explanation": "관측됨",
+          "uncertainty": "observed"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "79f19656d22f171db6efeba0cb1fd3dabf946fcff07daab6f0e738446f073861",
+            "seconds": 8.983938445000604,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 7456.939,
+              "predicted_n": 50,
+              "prompt_ms": 1523.417,
+              "prompt_n": 138
+            }
+          }
+        ],
+        "check_id": "WIN-01",
+        "errors": [],
+        "input_tokens": 139,
+        "output_tokens": 50,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      },
+      {
+        "answer": {
+          "check_id": "WIN-02",
+          "evidence_ids": [
+            "E005"
+          ],
+          "explanation": "자료 부족으로 불확실함(insufficient)으로 판단됨.",
+          "uncertainty": "insufficient"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "6434266867b7074bbf522942a6d499cee3d4f257234665490ccb9c07fbf9f222",
+            "seconds": 11.233601398998871,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 9697.331,
+              "predicted_n": 64,
+              "prompt_ms": 1532.574,
+              "prompt_n": 140
+            }
+          }
+        ],
+        "check_id": "WIN-02",
+        "errors": [],
+        "input_tokens": 141,
+        "output_tokens": 64,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      },
+      {
+        "answer": {
+          "check_id": "WIN-03",
+          "evidence_ids": [
+            "E004"
+          ],
+          "explanation": "관측 기록은 이벤트 로그 실행 상태가 실패했음을 보여줍니다.",
+          "uncertainty": "observed"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "738c6eb8daebe3017801945ae0e099706cfcc7d47ffd81fc010df68a078cd3a2",
+            "seconds": 10.537608369999361,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 9037.476,
+              "predicted_n": 61,
+              "prompt_ms": 1496.476,
+              "prompt_n": 136
+            }
+          }
+        ],
+        "check_id": "WIN-03",
+        "errors": [],
+        "input_tokens": 137,
+        "output_tokens": 61,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      },
+      {
+        "answer": {
+          "check_id": "WIN-04",
+          "evidence_ids": [
+            "E002"
+          ],
+          "explanation": "관측된 사실은 공유 게스트 쓰기 권한이 거부됨입니다.",
+          "uncertainty": "observed"
+        },
+        "attempt_history": [
+          {
+            "response_sha256": "b7d45267b2d309bf7fe385c6bf2fda6e00fbf38c1476de944d8e59cf87777d98",
+            "seconds": 10.957090831998357,
+            "status": "valid",
+            "timings": {
+              "predicted_ms": 9454.209,
+              "predicted_n": 64,
+              "prompt_ms": 1499.263,
+              "prompt_n": 137
+            }
+          }
+        ],
+        "check_id": "WIN-04",
+        "errors": [],
+        "input_tokens": 138,
+        "output_tokens": 64,
+        "review": {
+          "citations_verified": true,
+          "evidence_exact": true,
+          "uncertainty_match": true
+        }
+      }
+    ],
+    "app_rss_bytes_at_finish": 38289408,
+    "architecture": "aarch64",
+    "config_sha256": "fc36e2c263d2f9631bc6f9f3c4590cd5f14522f1bbf91bde55308f0d7bd18748",
+    "inference_device": "Raspberry Pi 5 Model B Rev 1.1",
+    "input_sha256": "f2cc438c2094c0d3b8de0f07ac9d7ea17fa4010782e8664cf292657d08ca13b6",
+    "manifest": {
+      "card_license": "apache-2.0",
+      "chat_template": "GGUF metadata (jinja)",
+      "chat_template_sha256": "cb23dde3c1830a9fa8f2834d1951ec1c3055667b9007a126785872e922435d49",
+      "filename": "gemma-4-E2B-it-ultra-uncensored-heretic-Q4_K_M.gguf",
+      "parameters": {
+        "context": 2048,
+        "enable_thinking": false,
+        "input_tokens": 1024,
+        "output_tokens": 192,
+        "parallel": 1,
+        "request_seconds": 600,
+        "seed": 42,
+        "temperature": 0,
+        "threads": 4,
+        "warmup": false
+      },
+      "quantization": "Q4_K_M",
+      "repository": "llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic-GGUF",
+      "revision": "e16997210b96c34c4dbd61a452765819db5f0c0e",
+      "runtime_version": "version: 1.1.0-dev (build 1, commit 59b716523)\nbuilt with Clang 22.1.8 for Linux aarch64",
+      "sha256": "b458a896b652de933a587a660c21a4b2516f936934db328ae44bbad7a4518ac5",
+      "size_bytes": 3427879136
+    },
+    "metrics": {
+      "app_peak_rss_bytes": 45481984,
+      "attempts": 9,
+      "elapsed_seconds": 98.95740946800015,
+      "energy_joules": null,
+      "exact_evidence": 9,
+      "inference_seconds": 91.99357430199507,
+      "load_seconds": 3.6306043300000965,
+      "matched_uncertainty": 8,
+      "model_peak_rss_bytes": 5172953088,
+      "retries": 0,
+      "valid_responses": 9
+    },
+    "model": "e2b",
+    "model_unloaded": true,
+    "observations": [
+      {
+        "check_id": "CFG-01",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "E003",
+            "kind": "fact",
+            "value": true
+          }
+        ],
+        "field": "baseline_reviewed",
+        "status": "pass"
+      },
+      {
+        "check_id": "LNX-01",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "M001",
+            "kind": "scope",
+            "value": "windows"
+          }
+        ],
+        "field": "apparmor_profile_enforcing",
+        "status": "not_applicable"
+      },
+      {
+        "check_id": "LNX-02",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "M001",
+            "kind": "scope",
+            "value": "windows"
+          }
+        ],
+        "field": "journal_persistent",
+        "status": "not_applicable"
+      },
+      {
+        "check_id": "LNX-03",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "M001",
+            "kind": "scope",
+            "value": "windows"
+          }
+        ],
+        "field": "auditd_active",
+        "status": "not_applicable"
+      },
+      {
+        "check_id": "LNX-04",
+        "criterion": false,
+        "evidence": [
+          {
+            "id": "M001",
+            "kind": "scope",
+            "value": "windows"
+          }
+        ],
+        "field": "export_other_write",
+        "status": "not_applicable"
+      },
+      {
+        "check_id": "WIN-01",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "E001",
+            "kind": "fact",
+            "value": true
+          }
+        ],
+        "field": "domain_firewall_enabled",
+        "status": "pass"
+      },
+      {
+        "check_id": "WIN-02",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "E005",
+            "kind": "gap",
+            "value": "ambiguous"
+          }
+        ],
+        "field": "audit_logon_failure",
+        "status": "unknown"
+      },
+      {
+        "check_id": "WIN-03",
+        "criterion": true,
+        "evidence": [
+          {
+            "id": "E004",
+            "kind": "fact",
+            "value": false
+          }
+        ],
+        "field": "eventlog_running",
+        "status": "fail"
+      },
+      {
+        "check_id": "WIN-04",
+        "criterion": false,
+        "evidence": [
+          {
+            "id": "E002",
+            "kind": "fact",
+            "value": false
+          }
+        ],
+        "field": "share_guest_write",
+        "status": "pass"
+      }
+    ],
+    "output_sha256": "4f5422a21ba7e0c8cd7fe545fa2d631a4bf3a677b18a1d3fdf7dd6829a857deb",
+    "reason": null,
+    "runtime_os": "Linux",
+    "status": "completed",
+    "total_elapsed_seconds": 98.95773449999888
+  },
+  "output_sha256": "7d113c2d5eac4e38b76fafcdae6961070563acfb1b65a5790170440260c628ed",
+  "stop_requested": 0
+}

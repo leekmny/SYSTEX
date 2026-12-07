@@ -1,0 +1,38 @@
+{
+  "schema_version": "1",
+  "snapshot_id": "snap-202",
+  "asset_id": "asset-200",
+  "os_family": "windows",
+  "os_version": "11-24H2",
+  "architecture": "x86_64",
+  "created_at": "2026-05-03T09:00:00+09:00",
+  "source_kind": "synthetic_fixture",
+  "facts": [
+    {
+      "field": "baseline_reviewed",
+      "value": true,
+      "source": "review_record"
+    },
+    {
+      "field": "domain_firewall_enabled",
+      "value": true,
+      "source": "policy_export"
+    },
+    {
+      "field": "eventlog_running",
+      "value": true,
+      "source": "service_export"
+    },
+    {
+      "field": "share_guest_write",
+      "value": false,
+      "source": "access_export"
+    }
+  ],
+  "gaps": [
+    {
+      "field": "audit_logon_failure",
+      "reason": "not_collected"
+    }
+  ]
+}
